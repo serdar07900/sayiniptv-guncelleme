@@ -1,16 +1,16 @@
 {
- "versionCode": 93,
- "versionName": "00.10.07",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.07.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.07.apk.gz",
- "size": 6346689,
- "sha256": "40058b10620883924403aace07bb5b1c84f9c6f8c533c4a63e828745b3093713",
- "notes": "TV kapatılıp açılınca donuk görüntü düzeltildi",
+ "versionCode": 94,
+ "versionName": "00.10.08",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.08.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.08.apk.gz",
+ "size": 6346077,
+ "sha256": "3286ee49a2a82bc3c09bcf9af8ce58f5bda92a83995ed5119ebf53c9a7f0d15c",
+ "notes": "Baştan kod denetimi: eski cihaz çökmeleri, uydu çift ayarlama, film donuk görüntü düzeltildi",
  "patches": {
-  "92": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-92-93.bin",
-   "from": "6828d6162957b9ec371a9bcd64be78d075201eccaf79b470f051f60b13731a43",
-   "size": 525233
+  "93": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-93-94.bin",
+   "from": "40058b10620883924403aace07bb5b1c84f9c6f8c533c4a63e828745b3093713",
+   "size": 479042
   }
  }
 }
