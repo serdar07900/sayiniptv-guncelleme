@@ -1,16 +1,16 @@
 {
- "versionCode": 70,
- "versionName": "00.09.05",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.05.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.05.apk.gz",
- "size": 6039152,
- "sha256": "70e21fd2dce0572422fab1516a70412af11d4dea2e552216b31fd3dedbbb4414",
- "notes": "Yetişkin/kilitli kanal izlenip kapatılınca uygulama o içerik hiç izlenmemiş gibi açılıyor",
+ "versionCode": 71,
+ "versionName": "00.09.06",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.06.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.06.apk.gz",
+ "size": 6041109,
+ "sha256": "8b9d72a182113eb60a3ae13e37e7d556e10d41aac32c52727844a4773fe043a7",
+ "notes": "XXX kategorisindeki yapımlar adı ne olursa olsun geçmişte ve listelerde gizleniyor",
  "patches": {
-  "69": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-69-70.bin",
-   "from": "ef2371f650892824f8bc200190bf6735c7f344cac792522616de01eedfffe240",
-   "size": 282182
+  "70": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-70-71.bin",
+   "from": "70e21fd2dce0572422fab1516a70412af11d4dea2e552216b31fd3dedbbb4414",
+   "size": 474638
   }
  }
 }
