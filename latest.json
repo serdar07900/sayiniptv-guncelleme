@@ -1,16 +1,16 @@
 {
- "versionCode": 58,
- "versionName": "07.09.00",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.09.00.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.09.00.apk.gz",
- "size": 18808792,
- "sha256": "28fafdf098e7ea4b19542ed38cb213a1b9cf7591fd275f6a6c9e4cc76c56c333",
- "notes": "Uydu: sinyal, ses/altyazı, duraklatma, kayıt, zamanlı kayıt, açılış kanalı; Enigma2 kaldırıldı; ad temizliği",
+ "versionCode": 59,
+ "versionName": "07.10.00",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.10.00.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.10.00.apk.gz",
+ "size": 5824127,
+ "sha256": "e2526ec65dd91c55a8f206784a2513d601b8280f85580d791de27a6bb6788ccf",
+ "notes": "Şifreleme, parolalı yedek, diske duraklatma, sade menüler, küçük APK",
  "patches": {
-  "55": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-55-58.bin",
-   "from": "efb1bda870dc4f61999c4807b02fc0d006bdd7a92447151c94896e8bd1954e42",
-   "size": 1193167
+  "58": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-58-59.bin",
+   "from": "28fafdf098e7ea4b19542ed38cb213a1b9cf7591fd275f6a6c9e4cc76c56c333",
+   "size": 1928429
   }
  }
 }
