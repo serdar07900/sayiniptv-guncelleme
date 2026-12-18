@@ -1,16 +1,16 @@
 {
- "versionCode": 59,
- "versionName": "07.10.00",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.10.00.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.10.00.apk.gz",
- "size": 5824127,
- "sha256": "e2526ec65dd91c55a8f206784a2513d601b8280f85580d791de27a6bb6788ccf",
- "notes": "Şifreleme, parolalı yedek, diske duraklatma, sade menüler, küçük APK",
+ "versionCode": 60,
+ "versionName": "00.07.11",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.07.11.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.07.11.apk.gz",
+ "size": 5858377,
+ "sha256": "3db587a14be5393107a897a2982a28f8214c8cdf01d1f392cd001a494ab9368a",
+ "notes": "Hata kaydı gönderme, rehber saat düzeltme, elle XMLTV, Xtream hesap bilgisi, Hâlâ izliyor musunuz, kanal ses düzeyi ve ses dengeleme, sesli arama, kanal numarası verme, eksik logolar",
  "patches": {
-  "58": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-58-59.bin",
-   "from": "28fafdf098e7ea4b19542ed38cb213a1b9cf7591fd275f6a6c9e4cc76c56c333",
-   "size": 1928429
+  "59": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-59-60.bin",
+   "from": "e2526ec65dd91c55a8f206784a2513d601b8280f85580d791de27a6bb6788ccf",
+   "size": 764010
   }
  }
 }
