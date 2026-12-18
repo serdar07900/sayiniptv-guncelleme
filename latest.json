@@ -1,16 +1,16 @@
 {
- "versionCode": 61,
- "versionName": "00.08.00",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.08.00.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.08.00.apk.gz",
- "size": 5932547,
- "sha256": "5d78605d6f71206b3048bf725d2ac6a42a79067a8c7cf296548ebafa2300b515",
- "notes": "Kopya FHD/HD/SD kanalları birleştirme, ses gecikmesi, altyazı görünümü, arabellek, seri kayıt, çoklu izleme, TMDB bilgileri, ekran koruyucu, favori M3U aktarma, izleme istatistikleri",
+ "versionCode": 62,
+ "versionName": "00.08.01",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.08.01.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.08.01.apk.gz",
+ "size": 5936717,
+ "sha256": "38b4a02341713c8d0d09826178612470715bae3773d6cb5da1a1cd51c846423c",
+ "notes": "TMDB anahtarını telefondan QR ile yapıştırma ve doğrulama",
  "patches": {
-  "60": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-60-61.bin",
-   "from": "3db587a14be5393107a897a2982a28f8214c8cdf01d1f392cd001a494ab9368a",
-   "size": 750368
+  "61": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-61-62.bin",
+   "from": "5d78605d6f71206b3048bf725d2ac6a42a79067a8c7cf296548ebafa2300b515",
+   "size": 399724
   }
  }
 }
