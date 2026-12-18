@@ -1,16 +1,16 @@
 {
- "versionCode": 52,
- "versionName": "07.05.00",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.05.00.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.05.00.apk.gz",
- "size": 15758465,
- "sha256": "705af1ef9d279dfdbc2a2ae4a6bf688dd605dedcefd99291ef6cad9cd7331e4d",
- "notes": "Sayın TV 07.05.00: Yeni ad, hatırlatıcı bildirimleri, yedekleme, kendi kanal grupları, dil tercihleri, çökme koruması.",
+ "versionCode": 53,
+ "versionName": "07.06.00",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.06.00.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.06.00.apk.gz",
+ "size": 18730828,
+ "sha256": "c1f08cc5b8d80ec8032aacd6ebe49608b40d06971cbcd732e91f8f51adf9dd45",
+ "notes": "Sonraki bölüm geri sayımı, tek arama, canlı duraklat, indirme, Chromecast, çocuk profili, yeni ayarlar düzeni",
  "patches": {
-  "51": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-51-52.bin",
-   "from": "9550d10948e6551da9f2bbd8712acfdb8ddafbd1b865b37016bbdf5069e08586",
-   "size": 2026040
+  "52": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-52-53.bin",
+   "from": "705af1ef9d279dfdbc2a2ae4a6bf688dd605dedcefd99291ef6cad9cd7331e4d",
+   "size": 4101358
   }
  }
 }
