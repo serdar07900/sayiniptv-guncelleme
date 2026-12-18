@@ -1,16 +1,16 @@
 {
- "versionCode": 91,
- "versionName": "00.10.05",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.05.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.05.apk.gz",
- "size": 6340885,
- "sha256": "df4ce5b306f986342a992eb99027394e923b0b735cdd2b58c1bad2277de78902",
- "notes": "IPTV donunca uydudan izlensin mi diye sorar",
+ "versionCode": 92,
+ "versionName": "00.10.06",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.06.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.06.apk.gz",
+ "size": 6344707,
+ "sha256": "6828d6162957b9ec371a9bcd64be78d075201eccaf79b470f051f60b13731a43",
+ "notes": "TV açılınca Kumsal TV daha erken ve kesin açılır",
  "patches": {
-  "90": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-90-91.bin",
-   "from": "295229b072c43e75fa2f13ddc696e7a9b211bb9f3724a78487138b96689a640f",
-   "size": 360213
+  "91": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-91-92.bin",
+   "from": "df4ce5b306f986342a992eb99027394e923b0b735cdd2b58c1bad2277de78902",
+   "size": 460778
   }
  }
 }
