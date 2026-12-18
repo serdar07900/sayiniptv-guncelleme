@@ -1,16 +1,16 @@
 {
- "versionCode": 63,
- "versionName": "00.08.02",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.08.02.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.08.02.apk.gz",
- "size": 5937492,
- "sha256": "d9083467a674acb81c3f3cdecc0edf7bafac384360ce26ba567dc579bc2bd119",
- "notes": "Film ve dizi bilgileri (TMDB) hazır geliyor, anahtar girmeye gerek yok",
+ "versionCode": 64,
+ "versionName": "00.08.03",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.08.03.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.08.03.apk.gz",
+ "size": 5937855,
+ "sha256": "b7867dd6ef35fc72e814add795bbfdbf95427cff3cbb064858b13924daee6ee6",
+ "notes": "Altyazı arama (OpenSubtitles) hazır geliyor, anahtar girmeye gerek yok",
  "patches": {
-  "62": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-62-63.bin",
-   "from": "38b4a02341713c8d0d09826178612470715bae3773d6cb5da1a1cd51c846423c",
-   "size": 331582
+  "63": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-63-64.bin",
+   "from": "d9083467a674acb81c3f3cdecc0edf7bafac384360ce26ba567dc579bc2bd119",
+   "size": 299083
   }
  }
 }
