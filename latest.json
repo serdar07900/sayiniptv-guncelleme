@@ -1,16 +1,16 @@
 {
- "versionCode": 77,
- "versionName": "00.09.12",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.12.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.12.apk.gz",
- "size": 6106557,
- "sha256": "ea411a5260054cd09cb5c303eecdc2bcd4e29a7c9afdd9af631d88438c70606f",
- "notes": "Deneme güncellemesi; küçük kanal bilgi çubuğu; sol menü ekrana sığıyor; Sinyal var göstergesi",
+ "versionCode": 78,
+ "versionName": "00.09.13",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.13.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.13.apk.gz",
+ "size": 6120299,
+ "sha256": "da5702351ec9d332607f45defff7953e45b6bac457cae727688173f943b348af",
+ "notes": "Açılmayan kanalda IPTV/uydu geçiş önerisi (sorarak); ana sayfada hava durumu",
  "patches": {
-  "76": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-76-77.bin",
-   "from": "1f39d64c8cd42abfc42519e54f5401b30ae12a6a2b5d60b242cc1ed559583461",
-   "size": 562076
+  "77": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-77-78.bin",
+   "from": "ea411a5260054cd09cb5c303eecdc2bcd4e29a7c9afdd9af631d88438c70606f",
+   "size": 573366
   }
  }
 }
