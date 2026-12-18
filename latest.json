@@ -1,16 +1,16 @@
 {
- "versionCode": 87,
- "versionName": "00.10.01",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.01.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.01.apk.gz",
- "size": 6337629,
- "sha256": "17125b8d67aba9900f61376f76c9bca5a6c6d8737462437040c19c348faf1c10",
- "notes": "Ayarlar sadeleşti (Gelişmiş satırları, birleşik menüler); İzlemeye devam kartından kaldırma",
+ "versionCode": 88,
+ "versionName": "00.10.02",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.02.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.02.apk.gz",
+ "size": 6339140,
+ "sha256": "b407c020a6972e13d66a7cc181c005a387f9390d5a09d98b2529ff7e3a20b767",
+ "notes": "Kopya kanal birleştirme farklı yazımları da tanıyor",
  "patches": {
-  "86": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-86-87.bin",
-   "from": "2f07620f8163b28996a001eb6331860fe7a76b2d104232a34d1b66971bc3089f",
-   "size": 394204
+  "87": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-87-88.bin",
+   "from": "17125b8d67aba9900f61376f76c9bca5a6c6d8737462437040c19c348faf1c10",
+   "size": 450856
   }
  }
 }
