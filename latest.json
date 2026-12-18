@@ -1,16 +1,16 @@
 {
- "versionCode": 84,
- "versionName": "00.09.19",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.19.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.19.apk.gz",
- "size": 6327116,
- "sha256": "8ad84cf3dbf5204f6c5cff15d58d7e32e1dff7fb463d635ca8508a1252d8edf8",
- "notes": "Hafif mod (yavaş TV'ler için)",
+ "versionCode": 85,
+ "versionName": "00.09.20",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.20.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.20.apk.gz",
+ "size": 6330424,
+ "sha256": "b311d83d1903b80101046f0f59d98e91aaeceeea74cabfac118b73551714ab95",
+ "notes": "TV açılınca Kumsal TV açılsın",
  "patches": {
-  "83": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-83-84.bin",
-   "from": "ce19a956f9360dd6d3c4846d8d33241badc1f57e3dd5263b34d7425c4dc99a1d",
-   "size": 656082
+  "84": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-84-85.bin",
+   "from": "8ad84cf3dbf5204f6c5cff15d58d7e32e1dff7fb463d635ca8508a1252d8edf8",
+   "size": 589013
   }
  }
 }
