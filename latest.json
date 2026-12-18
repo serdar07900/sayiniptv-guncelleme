@@ -1,16 +1,16 @@
 {
- "versionCode": 81,
- "versionName": "00.09.16",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.16.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.16.apk.gz",
- "size": 6303286,
- "sha256": "cf639dd27cfd0928c52ffba5e4daf90cbd442d85ec568aee25b72c4805836aeb",
- "notes": "Yeni Kumsal TV simgesi ve TV afişi",
+ "versionCode": 82,
+ "versionName": "00.09.17",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.17.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.17.apk.gz",
+ "size": 6317779,
+ "sha256": "db85f6c711129b616780f695a09f763e7b7bafe1459e1d9486a0a84f3b9f11b0",
+ "notes": "Sesli komut, bugünkü maçlar, abonelik uyarısı, yenilenen oynatıcı",
  "patches": {
-  "80": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-80-81.bin",
-   "from": "c5a706e8e081d394bcb4e2986a7d7e6cb841cd2a9ec8c04d4167337692efdf76",
-   "size": 578078
+  "81": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-81-82.bin",
+   "from": "cf639dd27cfd0928c52ffba5e4daf90cbd442d85ec568aee25b72c4805836aeb",
+   "size": 653986
   }
  }
 }
