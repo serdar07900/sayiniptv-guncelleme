@@ -1,16 +1,16 @@
 {
- "versionCode": 92,
- "versionName": "00.10.06",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.06.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.06.apk.gz",
- "size": 6344707,
- "sha256": "6828d6162957b9ec371a9bcd64be78d075201eccaf79b470f051f60b13731a43",
- "notes": "TV açılınca Kumsal TV daha erken ve kesin açılır",
+ "versionCode": 93,
+ "versionName": "00.10.07",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.07.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.07.apk.gz",
+ "size": 6346689,
+ "sha256": "40058b10620883924403aace07bb5b1c84f9c6f8c533c4a63e828745b3093713",
+ "notes": "TV kapatılıp açılınca donuk görüntü düzeltildi",
  "patches": {
-  "91": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-91-92.bin",
-   "from": "df4ce5b306f986342a992eb99027394e923b0b735cdd2b58c1bad2277de78902",
-   "size": 460778
+  "92": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-92-93.bin",
+   "from": "6828d6162957b9ec371a9bcd64be78d075201eccaf79b470f051f60b13731a43",
+   "size": 525233
   }
  }
 }
