@@ -1,16 +1,16 @@
 {
- "versionCode": 83,
- "versionName": "00.09.18",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.18.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.18.apk.gz",
- "size": 6323001,
- "sha256": "ce19a956f9360dd6d3c4846d8d33241badc1f57e3dd5263b34d7425c4dc99a1d",
- "notes": "Sevebileceğiniz filmler ve diziler; Şu an sporda satırı düzeltildi",
+ "versionCode": 84,
+ "versionName": "00.09.19",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.19.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.19.apk.gz",
+ "size": 6327116,
+ "sha256": "8ad84cf3dbf5204f6c5cff15d58d7e32e1dff7fb463d635ca8508a1252d8edf8",
+ "notes": "Hafif mod (yavaş TV'ler için)",
  "patches": {
-  "82": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-82-83.bin",
-   "from": "db85f6c711129b616780f695a09f763e7b7bafe1459e1d9486a0a84f3b9f11b0",
-   "size": 453301
+  "83": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-83-84.bin",
+   "from": "ce19a956f9360dd6d3c4846d8d33241badc1f57e3dd5263b34d7425c4dc99a1d",
+   "size": 656082
   }
  }
 }
