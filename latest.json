@@ -1,16 +1,16 @@
 {
- "versionCode": 67,
- "versionName": "00.09.02",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.02.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.02.apk.gz",
- "size": 6013038,
- "sha256": "db05060d7ce7d0cdfef5b0083b1113deb9f045bf50823173238bed41e27dd89d",
- "notes": "Son izlenen kanallardan kaldırma (basılı tut)",
+ "versionCode": 68,
+ "versionName": "00.09.03",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.03.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.03.apk.gz",
+ "size": 6021437,
+ "sha256": "1cad02c1d4ed4a65fac5b3481cd89ec908b050f8d5d232c6eae1e514cb520780",
+ "notes": "XXX içerikler son izlenenlerde ve ana sayfada gizlendi; İzlemeye devam ve Favori kanallar geri geldi; ana sayfada önce son izlenen kanallar ve Uydu kanalları; Ayarlar sekmeli ve sade",
  "patches": {
-  "66": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-66-67.bin",
-   "from": "106459325f289bb25f7e7ee6fe4a61c39814705fd6bb00bb3576b52bee3d5fb3",
-   "size": 355557
+  "67": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-67-68.bin",
+   "from": "db05060d7ce7d0cdfef5b0083b1113deb9f045bf50823173238bed41e27dd89d",
+   "size": 487034
   }
  }
 }
