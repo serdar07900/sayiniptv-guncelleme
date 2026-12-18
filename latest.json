@@ -1,16 +1,16 @@
 {
- "versionCode": 72,
- "versionName": "00.09.07",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.07.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.07.apk.gz",
- "size": 6041937,
- "sha256": "1b7f103de93e5fe55cd8cbaa2c8381f33536539cac3c13e23a54c6e583d51d30",
- "notes": "Ayarlar küçüldü; sol sekmeler tek ekranda; simgeler eşit boyda",
+ "versionCode": 73,
+ "versionName": "00.09.08",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.08.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.08.apk.gz",
+ "size": 6061006,
+ "sha256": "f0490ab20b80a238add3bfd23b62ebbae32b3e508f749163de524146a51df4c7",
+ "notes": "Yetişkin gizleme, hızlı kanal geçişi, otomatik sonraki bölüm, Şu an yayında, TMDB benzerleri, kayıt aktarma, Yenilikler",
  "patches": {
-  "71": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-71-72.bin",
-   "from": "8b9d72a182113eb60a3ae13e37e7d556e10d41aac32c52727844a4773fe043a7",
-   "size": 303096
+  "72": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-72-73.bin",
+   "from": "1b7f103de93e5fe55cd8cbaa2c8381f33536539cac3c13e23a54c6e583d51d30",
+   "size": 452215
   }
  }
 }
