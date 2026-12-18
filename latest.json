@@ -1,16 +1,16 @@
 {
- "versionCode": 71,
- "versionName": "00.09.06",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.06.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.06.apk.gz",
- "size": 6041109,
- "sha256": "8b9d72a182113eb60a3ae13e37e7d556e10d41aac32c52727844a4773fe043a7",
- "notes": "XXX kategorisindeki yapımlar adı ne olursa olsun geçmişte ve listelerde gizleniyor",
+ "versionCode": 72,
+ "versionName": "00.09.07",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.07.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.07.apk.gz",
+ "size": 6041937,
+ "sha256": "1b7f103de93e5fe55cd8cbaa2c8381f33536539cac3c13e23a54c6e583d51d30",
+ "notes": "Ayarlar küçüldü; sol sekmeler tek ekranda; simgeler eşit boyda",
  "patches": {
-  "70": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-70-71.bin",
-   "from": "70e21fd2dce0572422fab1516a70412af11d4dea2e552216b31fd3dedbbb4414",
-   "size": 474638
+  "71": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-71-72.bin",
+   "from": "8b9d72a182113eb60a3ae13e37e7d556e10d41aac32c52727844a4773fe043a7",
+   "size": 303096
   }
  }
 }
