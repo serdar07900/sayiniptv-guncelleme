@@ -1,16 +1,16 @@
 {
- "versionCode": 65,
- "versionName": "00.09.00",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.00.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.00.apk.gz",
- "size": 6011641,
- "sha256": "fb65d10ea9278c341d0492d8b3a210e7f857045e8513108a40255cb03e32b910",
- "notes": "Yeni ana sayfa, yenilenen film oynatıcısı, girişi atla, altyazı zamanlaması, otomatik Türkçe altyazı, yeni bölüm haberi, popüler filmler, yedek sunucu, kayıtları telefona aktarma",
+ "versionCode": 66,
+ "versionName": "00.09.01",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.01.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.01.apk.gz",
+ "size": 6009989,
+ "sha256": "106459325f289bb25f7e7ee6fe4a61c39814705fd6bb00bb3576b52bee3d5fb3",
+ "notes": "Ana sayfadan İzlemeye devam ve Favori kanallar rafları kaldırıldı",
  "patches": {
-  "64": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-64-65.bin",
-   "from": "b7867dd6ef35fc72e814add795bbfdbf95427cff3cbb064858b13924daee6ee6",
-   "size": 806068
+  "65": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-65-66.bin",
+   "from": "fb65d10ea9278c341d0492d8b3a210e7f857045e8513108a40255cb03e32b910",
+   "size": 351355
   }
  }
 }
