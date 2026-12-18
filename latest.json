@@ -1,6 +1,16 @@
 {
- "versionCode": 50,
- "versionName": "07.03.00",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.03.00.apk",
- "notes": "SAYINIPTV 07.03.00: Yeni sürüm numarası biçimi, yayın derlemesi."
+ "versionCode": 51,
+ "versionName": "07.04.00",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.04.00.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.04.00.apk.gz",
+ "size": 15652593,
+ "sha256": "9550d10948e6551da9f2bbd8712acfdb8ddafbd1b865b37016bbdf5069e08586",
+ "notes": "SAYINIPTV 07.04.00: Güncellemeler arka planda ve yalnızca değişen kısım indirilerek yapılır.",
+ "patches": {
+  "50": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-50-51.bin",
+   "from": "b61cff2e3a44a7edb0d6d408b36224d6f902bad804a5e27c961407e43e69d86b",
+   "size": 5725410
+  }
+ }
 }
