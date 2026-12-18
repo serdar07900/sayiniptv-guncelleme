@@ -1,16 +1,16 @@
 {
- "versionCode": 54,
- "versionName": "07.06.01",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.06.01.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.06.01.apk.gz",
- "size": 18736375,
- "sha256": "487b788b9e02951aff7552a098c1e5e5f2e4a99819429b4d745a85cba4742baa",
- "notes": "Uydu kanal arama, TKGS yönlendirmesi",
+ "versionCode": 55,
+ "versionName": "07.07.00",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.07.00.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-07.07.00.apk.gz",
+ "size": 18783567,
+ "sha256": "efb1bda870dc4f61999c4807b02fc0d006bdd7a92447151c94896e8bd1954e42",
+ "notes": "Kayıt, dış oynatıcı, oynatıcı ayarları, altyazı ekleme, profiller",
  "patches": {
-  "53": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-53-54.bin",
-   "from": "c1f08cc5b8d80ec8032aacd6ebe49608b40d06971cbcd732e91f8f51adf9dd45",
-   "size": 823772
+  "54": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-54-55.bin",
+   "from": "487b788b9e02951aff7552a098c1e5e5f2e4a99819429b4d745a85cba4742baa",
+   "size": 1248192
   }
  }
 }
