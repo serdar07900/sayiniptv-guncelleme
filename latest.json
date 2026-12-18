@@ -1,16 +1,16 @@
 {
- "versionCode": 79,
- "versionName": "00.09.14",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.14.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.14.apk.gz",
- "size": 6124960,
- "sha256": "1475e0756e904c972f1052777ca3fe2cdcffbd302765b4c24d16ebd639d791f1",
- "notes": "Hava durumu konumdan (izin istemez)",
+ "versionCode": 80,
+ "versionName": "00.09.15",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.15.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.09.15.apk.gz",
+ "size": 6125116,
+ "sha256": "c5a706e8e081d394bcb4e2986a7d7e6cb841cd2a9ec8c04d4167337692efdf76",
+ "notes": "Uygulamanın adı Kumsal TV oldu",
  "patches": {
-  "78": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-78-79.bin",
-   "from": "da5702351ec9d332607f45defff7953e45b6bac457cae727688173f943b348af",
-   "size": 451505
+  "79": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-79-80.bin",
+   "from": "1475e0756e904c972f1052777ca3fe2cdcffbd302765b4c24d16ebd639d791f1",
+   "size": 261242
   }
  }
 }
