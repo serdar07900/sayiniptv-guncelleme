@@ -1,16 +1,16 @@
 {
- "versionCode": 86,
- "versionName": "00.10.00",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.00.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.00.apk.gz",
- "size": 6331782,
- "sha256": "2f07620f8163b28996a001eb6331860fe7a76b2d104232a34d1b66971bc3089f",
- "notes": "Yeni görünüm: Kumsal teması; kanal listesi ve bilgi çubuğu düzenlendi",
+ "versionCode": 87,
+ "versionName": "00.10.01",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.01.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.01.apk.gz",
+ "size": 6337629,
+ "sha256": "17125b8d67aba9900f61376f76c9bca5a6c6d8737462437040c19c348faf1c10",
+ "notes": "Ayarlar sadeleşti (Gelişmiş satırları, birleşik menüler); İzlemeye devam kartından kaldırma",
  "patches": {
-  "85": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-85-86.bin",
-   "from": "b311d83d1903b80101046f0f59d98e91aaeceeea74cabfac118b73551714ab95",
-   "size": 345284
+  "86": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-86-87.bin",
+   "from": "2f07620f8163b28996a001eb6331860fe7a76b2d104232a34d1b66971bc3089f",
+   "size": 394204
   }
  }
 }
