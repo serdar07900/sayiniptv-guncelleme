@@ -1,16 +1,16 @@
 {
- "versionCode": 88,
- "versionName": "00.10.02",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.02.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.02.apk.gz",
- "size": 6339140,
- "sha256": "b407c020a6972e13d66a7cc181c005a387f9390d5a09d98b2529ff7e3a20b767",
- "notes": "Kopya kanal birleştirme farklı yazımları da tanıyor",
+ "versionCode": 90,
+ "versionName": "00.10.04",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.04.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.04.apk.gz",
+ "size": 6340302,
+ "sha256": "295229b072c43e75fa2f13ddc696e7a9b211bb9f3724a78487138b96689a640f",
+ "notes": "Alt bilgi çubuğu küçüldü; uydu kanallarında IPTV yayın akışı yedeği",
  "patches": {
-  "87": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-87-88.bin",
-   "from": "17125b8d67aba9900f61376f76c9bca5a6c6d8737462437040c19c348faf1c10",
-   "size": 450856
+  "88": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-88-90.bin",
+   "from": "b407c020a6972e13d66a7cc181c005a387f9390d5a09d98b2529ff7e3a20b767",
+   "size": 320145
   }
  }
 }
