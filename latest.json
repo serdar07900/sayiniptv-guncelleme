@@ -1,16 +1,16 @@
 {
- "versionCode": 153,
- "versionName": "00.10.67",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.67.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.67.apk.gz",
- "size": 6855127,
- "sha256": "069704eb5cf3cdc901d2afa27b64679cb6ef80387a3cf146d249dbe8d8421303",
- "notes": "Boş listede çökme düzeltmesi",
+ "versionCode": 154,
+ "versionName": "00.10.68",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.68.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.68.apk.gz",
+ "size": 6855652,
+ "sha256": "b1ba1e23a7d220076ed4d5a21a4bea891e2fcd404a3debbe41d3ff467cade8b6",
+ "notes": "Ana sayfa, çocuk ve ayarlar üst kısmı sadeleşti",
  "patches": {
-  "152": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-152-153.bin",
-   "from": "607db9c44fc5f906db49876373ac87b701632b0e481281f2545cb157817084c7",
-   "size": 255918
+  "153": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-153-154.bin",
+   "from": "069704eb5cf3cdc901d2afa27b64679cb6ef80387a3cf146d249dbe8d8421303",
+   "size": 352307
   }
  }
 }
