@@ -1,16 +1,16 @@
 {
- "versionCode": 140,
- "versionName": "00.10.54",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.54.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.54.apk.gz",
- "size": 6802383,
- "sha256": "e1c868f09db3f299af14e5a3043eefd2a9ad3a6048167abde40a47a6773c07df",
- "notes": "IPTV listeleri her açılışta inmez; donma algılama iyileşti",
+ "versionCode": 141,
+ "versionName": "00.10.55",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.55.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.55.apk.gz",
+ "size": 6807384,
+ "sha256": "ad08fec28a06f818672172bcf257e47efab202c7faf09fb26fd6644a20e1f8cb",
+ "notes": "Hata taraması düzeltmeleri; film afişleri tek bağlantılı hesapta hızlandı",
  "patches": {
-  "139": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-139-140.bin",
-   "from": "9ea10df84973d821cedb00a073e8ff7579bd8388b1fd7d3e448fcbde44e8e8a5",
-   "size": 406058
+  "140": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-140-141.bin",
+   "from": "e1c868f09db3f299af14e5a3043eefd2a9ad3a6048167abde40a47a6773c07df",
+   "size": 491550
   }
  }
 }
