@@ -1,16 +1,16 @@
 {
- "versionCode": 162,
- "versionName": "00.10.76",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.76.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.76.apk.gz",
- "size": 6861598,
- "sha256": "12572fd586c4f14087b766b822c0248c5ca3a1454e1921670aaa9c154682ce33",
- "notes": "Uydu alıcısı adresine yazılan port ve https artık dikkate alınıyor",
+ "versionCode": 163,
+ "versionName": "00.10.77",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.77.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.77.apk.gz",
+ "size": 6857583,
+ "sha256": "0b0ae3f3554e7c84532ea8ad3c26d0672f56f72d20b28e1f266a8817b77cf517",
+ "notes": "Telefonda yatay tam ekran klavye kutusu kaldırıldı, klavye alttan açılıyor; Enigma2 kodu tamamen silindi",
  "patches": {
-  "161": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-161-162.bin",
-   "from": "a9bc1920c4015227c0a941e22e07e50caa00a12edf5abbde05d0108a87a40354",
-   "size": 452972
+  "162": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-162-163.bin",
+   "from": "12572fd586c4f14087b766b822c0248c5ca3a1454e1921670aaa9c154682ce33",
+   "size": 512370
   }
  }
 }
