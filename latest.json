@@ -1,16 +1,16 @@
 {
- "versionCode": 154,
- "versionName": "00.10.68",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.68.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.68.apk.gz",
- "size": 6855652,
- "sha256": "b1ba1e23a7d220076ed4d5a21a4bea891e2fcd404a3debbe41d3ff467cade8b6",
- "notes": "Ana sayfa, çocuk ve ayarlar üst kısmı sadeleşti",
+ "versionCode": 155,
+ "versionName": "00.10.69",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.69.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.69.apk.gz",
+ "size": 6856007,
+ "sha256": "0a1038de78a9000fc669800919cb7badc13cce65487c2081840ffaca960e6a0c",
+ "notes": "Duraklatılmış film dönüşte duraklatılmış kalır",
  "patches": {
-  "153": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-153-154.bin",
-   "from": "069704eb5cf3cdc901d2afa27b64679cb6ef80387a3cf146d249dbe8d8421303",
-   "size": 352307
+  "154": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-154-155.bin",
+   "from": "b1ba1e23a7d220076ed4d5a21a4bea891e2fcd404a3debbe41d3ff467cade8b6",
+   "size": 310356
   }
  }
 }
