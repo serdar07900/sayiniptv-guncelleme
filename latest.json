@@ -1,16 +1,16 @@
 {
- "versionCode": 107,
- "versionName": "00.10.21",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.21.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.21.apk.gz",
- "size": 6384239,
- "sha256": "d90f46fcc465cf0a386d2c52c7474c6d3c093acdbe54435fa3b1aa7d50e96f2e",
- "notes": "Ebeveyn kilidi: film/dizi listeleri ve bildirimden açılan kanallar",
+ "versionCode": 108,
+ "versionName": "00.10.22",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.22.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.22.apk.gz",
+ "size": 6393195,
+ "sha256": "bb4211613b4f2d3602438e824828342d3f79ff3a39b933de59229b8be29dd25d",
+ "notes": "Yayın kendine gelince asıl yayına (uydu/IPTV) geri dönülsün mü diye sorar; uydu donunca IPTV önerilir",
  "patches": {
-  "106": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-106-107.bin",
-   "from": "f353bfd9a111f11b588e7e68f69e26fc13ecc10228b53d3f53343b593b675c2b",
-   "size": 384905
+  "107": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-107-108.bin",
+   "from": "d90f46fcc465cf0a386d2c52c7474c6d3c093acdbe54435fa3b1aa7d50e96f2e",
+   "size": 572375
   }
  }
 }
