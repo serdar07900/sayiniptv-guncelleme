@@ -1,16 +1,16 @@
 {
- "versionCode": 108,
- "versionName": "00.10.22",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.22.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.22.apk.gz",
- "size": 6393195,
- "sha256": "bb4211613b4f2d3602438e824828342d3f79ff3a39b933de59229b8be29dd25d",
- "notes": "Yayın kendine gelince asıl yayına (uydu/IPTV) geri dönülsün mü diye sorar; uydu donunca IPTV önerilir",
+ "versionCode": 109,
+ "versionName": "00.10.23",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.23.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.23.apk.gz",
+ "size": 6394533,
+ "sha256": "428f6ceffaccfc65d8e73b3d1ec06537e771d4d8fbbef7ae3d276173e17cbe23",
+ "notes": "Geri dönüş sorusu düzeltmeleri: film/ana sayfa açıkken sorulmaz, uydu kaydını bozmaz",
  "patches": {
-  "107": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-107-108.bin",
-   "from": "d90f46fcc465cf0a386d2c52c7474c6d3c093acdbe54435fa3b1aa7d50e96f2e",
-   "size": 572375
+  "108": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-108-109.bin",
+   "from": "bb4211613b4f2d3602438e824828342d3f79ff3a39b933de59229b8be29dd25d",
+   "size": 474622
   }
  }
 }
