@@ -1,16 +1,16 @@
 {
- "versionCode": 116,
- "versionName": "00.10.30",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.30.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.30.apk.gz",
- "size": 6427043,
- "sha256": "5b5ac28bb610daad4b2c7b5154a4bd725cb429500f1937e72fb788718cd0f8a2",
- "notes": "Yeni: Sade ve Vitrin arayüzü (Ayarlar > Görünüm > Arayüz). Kanal listesi ve tam ekran menüsü sadeleşti.",
+ "versionCode": 117,
+ "versionName": "00.10.31",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.31.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.31.apk.gz",
+ "size": 6427961,
+ "sha256": "e6320698725a5d7befd2a5a41d0845bdd5f04eb849568759cb6257b28d9b5e1e",
+ "notes": "Yenilikler ve Hakkında pencereleri telefon ekranına sığıyor.",
  "patches": {
-  "115": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-115-116.bin",
-   "from": "01d11631c228f2f3838f21b559c9951d35524a62587b95fce6596b21542e89e0",
-   "size": 489978
+  "116": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-116-117.bin",
+   "from": "5b5ac28bb610daad4b2c7b5154a4bd725cb429500f1937e72fb788718cd0f8a2",
+   "size": 444231
   }
  }
 }
