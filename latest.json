@@ -1,16 +1,16 @@
 {
- "versionCode": 124,
- "versionName": "00.10.38",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.38.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.38.apk.gz",
- "size": 6465428,
- "sha256": "80b8fb3b412870179293f34a287a4b020900aac42e8b0eab97336f6531c0efee",
- "notes": "Vitrin: kanallar kart şeklinde. Yetişkin kategoriler gizleme kapalıyken görünür; afişsiz yetişkin filmlere videodan kare.",
+ "versionCode": 125,
+ "versionName": "00.10.39",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.39.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.39.apk.gz",
+ "size": 6465722,
+ "sha256": "9702214773ca2719dfd04507418832d646e5f9d32b7d53a79c9c4ca8c8cd570c",
+ "notes": "Vitrin ana sayfa: üstteki büyük alan küçültüldü.",
  "patches": {
-  "123": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-123-124.bin",
-   "from": "019d98a0e3937a86a94888fec9feb4c059c55452d002e3889d0663721f1bc807",
-   "size": 680062
+  "124": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-124-125.bin",
+   "from": "80b8fb3b412870179293f34a287a4b020900aac42e8b0eab97336f6531c0efee",
+   "size": 254376
   }
  }
 }
