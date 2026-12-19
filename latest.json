@@ -1,16 +1,16 @@
 {
- "versionCode": 152,
- "versionName": "00.10.66",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.66.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.66.apk.gz",
- "size": 6854951,
- "sha256": "607db9c44fc5f906db49876373ac87b701632b0e481281f2545cb157817084c7",
- "notes": "Donan kanalda aralıklı yeniden bağlanma",
+ "versionCode": 153,
+ "versionName": "00.10.67",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.67.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.67.apk.gz",
+ "size": 6855127,
+ "sha256": "069704eb5cf3cdc901d2afa27b64679cb6ef80387a3cf146d249dbe8d8421303",
+ "notes": "Boş listede çökme düzeltmesi",
  "patches": {
-  "151": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-151-152.bin",
-   "from": "0f3a232251a72e4a103bc310b903cf66ddb6e6b3e22d997409a6bb41864a30a0",
-   "size": 410053
+  "152": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-152-153.bin",
+   "from": "607db9c44fc5f906db49876373ac87b701632b0e481281f2545cb157817084c7",
+   "size": 255918
   }
  }
 }
