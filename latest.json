@@ -1,16 +1,16 @@
 {
- "versionCode": 133,
- "versionName": "00.10.47",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.47.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.47.apk.gz",
- "size": 6715341,
- "sha256": "88fc49c335a43f7be05b812a8de426d35eb8d4025ecbc0a7512e4b847fd0eeef",
- "notes": "Logosu olmayan kanallar için uygulama içi logo arşivi (ad + ülke eşleşmesi, IPTV bağlantısı harcamaz)",
+ "versionCode": 134,
+ "versionName": "00.10.48",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.48.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.48.apk.gz",
+ "size": 6720801,
+ "sha256": "cfcad5d097235bf6ab6a9671c82bc01b59ec2eeafd431d50d04e5bbd9abea139",
+ "notes": "Yedekler Google hesabına (Android yedeği) ve Gmail ile gönderme",
  "patches": {
-  "132": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-132-133.bin",
-   "from": "19f91552b785dd18e237a7ecc5ff93a98e8781fa915298f5dac36a8c1b867055",
-   "size": 747469
+  "133": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-133-134.bin",
+   "from": "88fc49c335a43f7be05b812a8de426d35eb8d4025ecbc0a7512e4b847fd0eeef",
+   "size": 639890
   }
  }
 }
