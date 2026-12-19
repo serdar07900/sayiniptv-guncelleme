@@ -1,16 +1,16 @@
 {
- "versionCode": 161,
- "versionName": "00.10.75",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.75.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.75.apk.gz",
- "size": 6860923,
- "sha256": "a9bc1920c4015227c0a941e22e07e50caa00a12edf5abbde05d0108a87a40354",
- "notes": "Alt klasördeki IPTV panelleri ve şifresinde + olan hesaplar artık bağlanıyor",
+ "versionCode": 162,
+ "versionName": "00.10.76",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.76.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.76.apk.gz",
+ "size": 6861598,
+ "sha256": "12572fd586c4f14087b766b822c0248c5ca3a1454e1921670aaa9c154682ce33",
+ "notes": "Uydu alıcısı adresine yazılan port ve https artık dikkate alınıyor",
  "patches": {
-  "160": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-160-161.bin",
-   "from": "d08404b1315d3952c2eeb8a810def9e1ea47f7304e4276d6e0543614934858f9",
-   "size": 288109
+  "161": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-161-162.bin",
+   "from": "a9bc1920c4015227c0a941e22e07e50caa00a12edf5abbde05d0108a87a40354",
+   "size": 452972
   }
  }
 }
