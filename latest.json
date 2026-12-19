@@ -1,16 +1,16 @@
 {
- "versionCode": 156,
- "versionName": "00.10.70",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.70.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.70.apk.gz",
- "size": 6856698,
- "sha256": "7b4709d1dfe22d856180a84661c19cb91216e9eed8a7440b2295b8a64bd71428",
- "notes": "Ad karşılaştırma hızlandırması",
+ "versionCode": 157,
+ "versionName": "00.10.71",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.71.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.71.apk.gz",
+ "size": 6858636,
+ "sha256": "f7d0375b769dac05dd695e6d210547dbb19a44c12d239de53c15fd8ae59e8fd3",
+ "notes": "Telefonda telefon klavyesi; ad düzeltmeleri",
  "patches": {
-  "155": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-155-156.bin",
-   "from": "0a1038de78a9000fc669800919cb7badc13cce65487c2081840ffaca960e6a0c",
-   "size": 321337
+  "156": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-156-157.bin",
+   "from": "7b4709d1dfe22d856180a84661c19cb91216e9eed8a7440b2295b8a64bd71428",
+   "size": 565144
   }
  }
 }
