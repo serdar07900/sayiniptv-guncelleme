@@ -1,16 +1,16 @@
 {
- "versionCode": 158,
- "versionName": "00.10.72",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.72.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.72.apk.gz",
- "size": 6859148,
- "sha256": "561b6ce3b3a72274d37c4ec3f713677f4d0d19fcdd026690a50e76200dfcda90",
- "notes": "BOM'lu M3U listelerinde bozuk ilk kanal ve kaçan EPG adresi düzeltildi; +03:00 saat dilimli EPG'ler artık okunuyor",
+ "versionCode": 159,
+ "versionName": "00.10.73",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.73.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.73.apk.gz",
+ "size": 6859588,
+ "sha256": "3c7f122414f2e288dcb346c11cb09f681be378597268646c5e94bd1c8a0a2bd7",
+ "notes": "Logosu null gelen Xtream kanallarında kırık logo düzeltildi, otomatik logo artık devreye giriyor",
  "patches": {
-  "157": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-157-158.bin",
-   "from": "f7d0375b769dac05dd695e6d210547dbb19a44c12d239de53c15fd8ae59e8fd3",
-   "size": 324350
+  "158": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-158-159.bin",
+   "from": "561b6ce3b3a72274d37c4ec3f713677f4d0d19fcdd026690a50e76200dfcda90",
+   "size": 323215
   }
  }
 }
