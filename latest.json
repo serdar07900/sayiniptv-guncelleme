@@ -1,16 +1,16 @@
 {
- "versionCode": 130,
- "versionName": "00.10.44",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.44.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.44.apk.gz",
- "size": 6529603,
- "sha256": "f3fcba258dd326f651e1fd60a86114010c99ba297109a1e3bf69ce9b07e0c872",
- "notes": "Altta yükleme çubuğu (yüzde, kalan süre). Güncellemeden sonra hazırlık hemen başlar.",
+ "versionCode": 131,
+ "versionName": "00.10.45",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.45.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.45.apk.gz",
+ "size": 6553407,
+ "sha256": "6148df3cb8c096b19f94e67620277c52616821e32ba00084af300c69c4dc1ebd",
+ "notes": "Yedek DNS: sağlayıcı DNS'inin bulamadığı yayın sunucuları şifreli DNS ile çözülür (kanal görüntüleri, oynatma, afişler).",
  "patches": {
-  "129": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-129-130.bin",
-   "from": "1efb2c28f4a814be05324bd18885f916d3307062014357b672b5fba82816434c",
-   "size": 528029
+  "130": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-130-131.bin",
+   "from": "f3fcba258dd326f651e1fd60a86114010c99ba297109a1e3bf69ce9b07e0c872",
+   "size": 718775
   }
  }
 }
