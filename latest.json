@@ -1,16 +1,16 @@
 {
- "versionCode": 95,
- "versionName": "00.10.09",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.09.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.09.apk.gz",
- "size": 6347804,
- "sha256": "8d43429ec1382537eb9eaa998e84cfcbb7c06e71e8825bfdb7751e768fe6e43f",
- "notes": "Ayarlar ve film sayfaları denetlendi; indirilenler kaynaksız oynuyor, VTT altyazı, çocuk profili indirme kilidi",
+ "versionCode": 96,
+ "versionName": "00.10.10",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.10.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.10.apk.gz",
+ "size": 6349078,
+ "sha256": "3203b9a7b7bf654f55947734fa3809e50caae3b06347f87e86d84e01445ced98",
+ "notes": "Kayıt kopmada yeniden bağlanıyor; silinen indirme duruyor",
  "patches": {
-  "94": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-94-95.bin",
-   "from": "3286ee49a2a82bc3c09bcf9af8ce58f5bda92a83995ed5119ebf53c9a7f0d15c",
-   "size": 371344
+  "95": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-95-96.bin",
+   "from": "8d43429ec1382537eb9eaa998e84cfcbb7c06e71e8825bfdb7751e768fe6e43f",
+   "size": 320243
   }
  }
 }
