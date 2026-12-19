@@ -1,16 +1,16 @@
 {
- "versionCode": 144,
- "versionName": "00.10.58",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.58.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.58.apk.gz",
- "size": 6813040,
- "sha256": "036a9cce62426fee06b5e176900ee3fc93275c710136a3fae531edce07ed4432",
- "notes": "Afişsiz filmlerde adlı kart; siyah kare düzeltmesi",
+ "versionCode": 145,
+ "versionName": "00.10.59",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.59.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.59.apk.gz",
+ "size": 6818446,
+ "sha256": "63f3511df488a28000f46b0ef91a8b09c24ed677ce69dca86a54626d598cc067",
+ "notes": "Yetişkin film afişleri daha hızlı; uygulama daha az yer kaplar",
  "patches": {
-  "143": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-143-144.bin",
-   "from": "6fdeabf650d2220fae9b82d72f35090cc3e312e77c328cdc240ae52bb91c1803",
-   "size": 511822
+  "144": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-144-145.bin",
+   "from": "036a9cce62426fee06b5e176900ee3fc93275c710136a3fae531edce07ed4432",
+   "size": 522331
   }
  }
 }
