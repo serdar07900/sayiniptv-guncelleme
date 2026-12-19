@@ -1,16 +1,16 @@
 {
- "versionCode": 142,
- "versionName": "00.10.56",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.56.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.56.apk.gz",
- "size": 6807948,
- "sha256": "1ba3a816e9d3888c31320b57028275958c1e21ea52d2c33ddcfc33e26afc2952",
- "notes": "Hazırlık her açılışta baştan başlamaz",
+ "versionCode": 143,
+ "versionName": "00.10.57",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.57.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.57.apk.gz",
+ "size": 6809693,
+ "sha256": "6fdeabf650d2220fae9b82d72f35090cc3e312e77c328cdc240ae52bb91c1803",
+ "notes": "Afiş ve logolar çok daha hızlı",
  "patches": {
-  "141": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-141-142.bin",
-   "from": "ad08fec28a06f818672172bcf257e47efab202c7faf09fb26fd6644a20e1f8cb",
-   "size": 292710
+  "142": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-142-143.bin",
+   "from": "1ba3a816e9d3888c31320b57028275958c1e21ea52d2c33ddcfc33e26afc2952",
+   "size": 625957
   }
  }
 }
