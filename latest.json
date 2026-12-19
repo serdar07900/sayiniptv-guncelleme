@@ -1,16 +1,16 @@
 {
- "versionCode": 160,
- "versionName": "00.10.74",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.74.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.74.apk.gz",
- "size": 6860182,
- "sha256": "d08404b1315d3952c2eeb8a810def9e1ea47f7304e4276d6e0543614934858f9",
- "notes": "Xtream yayın akışında düz metin program adlarının bozulması düzeltildi",
+ "versionCode": 161,
+ "versionName": "00.10.75",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.75.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.75.apk.gz",
+ "size": 6860923,
+ "sha256": "a9bc1920c4015227c0a941e22e07e50caa00a12edf5abbde05d0108a87a40354",
+ "notes": "Alt klasördeki IPTV panelleri ve şifresinde + olan hesaplar artık bağlanıyor",
  "patches": {
-  "159": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-159-160.bin",
-   "from": "3c7f122414f2e288dcb346c11cb09f681be378597268646c5e94bd1c8a0a2bd7",
-   "size": 329085
+  "160": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-160-161.bin",
+   "from": "d08404b1315d3952c2eeb8a810def9e1ea47f7304e4276d6e0543614934858f9",
+   "size": 288109
   }
  }
 }
