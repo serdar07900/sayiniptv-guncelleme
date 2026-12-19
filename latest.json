@@ -1,16 +1,16 @@
 {
- "versionCode": 97,
- "versionName": "00.10.11",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.11.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.11.apk.gz",
- "size": 6349987,
- "sha256": "a78cd0de222f0d5a0fe9d0db8104c25316c0d42b8d47a6a6b34eeabd9cf248ec",
- "notes": "Tüm uygulama denetlendi; çocuk profili arama açığı kapandı, kaynak düzenlemede favoriler güncelleniyor",
+ "versionCode": 99,
+ "versionName": "00.10.13",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.13.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.13.apk.gz",
+ "size": 6368450,
+ "sha256": "c2907bf99ae5be4e09c1008d185a62ee083ce2647a1434955f18446052a9531a",
+ "notes": "Aynı anda iki kayıt; yeni önizlemeli tema seçici; temalarda mavi kalan yazı ve düğmeler düzeltildi",
  "patches": {
-  "96": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-96-97.bin",
-   "from": "3203b9a7b7bf654f55947734fa3809e50caae3b06347f87e86d84e01445ced98",
-   "size": 491427
+  "97": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-97-99.bin",
+   "from": "a78cd0de222f0d5a0fe9d0db8104c25316c0d42b8d47a6a6b34eeabd9cf248ec",
+   "size": 641818
   }
  }
 }
