@@ -1,16 +1,16 @@
 {
- "versionCode": 157,
- "versionName": "00.10.71",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.71.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.71.apk.gz",
- "size": 6858636,
- "sha256": "f7d0375b769dac05dd695e6d210547dbb19a44c12d239de53c15fd8ae59e8fd3",
- "notes": "Telefonda telefon klavyesi; ad düzeltmeleri",
+ "versionCode": 158,
+ "versionName": "00.10.72",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.72.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.72.apk.gz",
+ "size": 6859148,
+ "sha256": "561b6ce3b3a72274d37c4ec3f713677f4d0d19fcdd026690a50e76200dfcda90",
+ "notes": "BOM'lu M3U listelerinde bozuk ilk kanal ve kaçan EPG adresi düzeltildi; +03:00 saat dilimli EPG'ler artık okunuyor",
  "patches": {
-  "156": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-156-157.bin",
-   "from": "7b4709d1dfe22d856180a84661c19cb91216e9eed8a7440b2295b8a64bd71428",
-   "size": 565144
+  "157": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-157-158.bin",
+   "from": "f7d0375b769dac05dd695e6d210547dbb19a44c12d239de53c15fd8ae59e8fd3",
+   "size": 324350
   }
  }
 }
