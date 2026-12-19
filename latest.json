@@ -1,16 +1,16 @@
 {
- "versionCode": 148,
- "versionName": "00.10.62",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.62.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.62.apk.gz",
- "size": 6824726,
- "sha256": "31f32c25283d56bd0e731e201f0fb0ce9955500662fdb51a0a6306464eece8e7",
- "notes": "Yedekten yüklemede hazırlık düzeltmesi",
+ "versionCode": 149,
+ "versionName": "00.10.63",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.63.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.63.apk.gz",
+ "size": 6847428,
+ "sha256": "5004ad2f01750b905fa3f413fc612ee1316094c0855a3c09a64e3308496e968e",
+ "notes": "Hava durumu cihaz konumundan; Google TV tarzı film/dizi kataloğu; hata düzeltmeleri",
  "patches": {
-  "147": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-147-148.bin",
-   "from": "b8498786f3be2e18474449c4ad3de39c4032098f5427610a6ff68a763e5f3540",
-   "size": 293369
+  "148": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-148-149.bin",
+   "from": "31f32c25283d56bd0e731e201f0fb0ce9955500662fdb51a0a6306464eece8e7",
+   "size": 674022
   }
  }
 }
