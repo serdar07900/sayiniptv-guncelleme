@@ -1,16 +1,16 @@
 {
- "versionCode": 114,
- "versionName": "00.10.28",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.28.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.28.apk.gz",
- "size": 6405769,
- "sha256": "7d958f296da421db08db5453e9b7a903bc7585c23ae79d9e158a3646bf542e7d",
- "notes": "Durdurulan ya da sinyal bulunamayan uydu kanalına yeniden basınca yayın artık yeniden açılıyor.",
+ "versionCode": 115,
+ "versionName": "00.10.29",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.29.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.29.apk.gz",
+ "size": 6417934,
+ "sha256": "01d11631c228f2f3838f21b559c9951d35524a62587b95fce6596b21542e89e0",
+ "notes": "Yeni: Reklam arası hatırlatıcısı ve gece sesi. Hakkında ekranı yenilendi.",
  "patches": {
-  "113": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-113-114.bin",
-   "from": "6d131ed10bb21764fd24294188715f3a47242d500aadb8b5880757c62b4939ed",
-   "size": 336549
+  "114": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-114-115.bin",
+   "from": "7d958f296da421db08db5453e9b7a903bc7585c23ae79d9e158a3646bf542e7d",
+   "size": 664686
   }
  }
 }
