@@ -1,16 +1,16 @@
 {
- "versionCode": 126,
- "versionName": "00.10.40",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.40.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.40.apk.gz",
- "size": 6489477,
- "sha256": "5cddbb4e6a915c5f27fb64af5fb898e44f04a285be0c24b87772fd98de44e375",
- "notes": "IPTV listeleri önceden indirilir (altta bildirim). Logosuz kanallara otomatik görüntü. Kartlar daha hızlı.",
+ "versionCode": 127,
+ "versionName": "00.10.41",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.41.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.41.apk.gz",
+ "size": 6511873,
+ "sha256": "0ff22bd72500660f94badee7a5600a260a571603035e020f119b9fc38146fee1",
+ "notes": "Büyük güncelleme: açılışta hazırlık ekranı, logosuz kanallara görüntü, yetişkin filmlere kare, pencere içi klavye ve PIN tuşları, daha hızlı kartlar.",
  "patches": {
-  "125": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-125-126.bin",
-   "from": "9702214773ca2719dfd04507418832d646e5f9d32b7d53a79c9c4ca8c8cd570c",
-   "size": 654289
+  "126": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-126-127.bin",
+   "from": "5cddbb4e6a915c5f27fb64af5fb898e44f04a285be0c24b87772fd98de44e375",
+   "size": 716758
   }
  }
 }
