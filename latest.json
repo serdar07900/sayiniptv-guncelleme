@@ -1,16 +1,16 @@
 {
- "versionCode": 123,
- "versionName": "00.10.37",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.37.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.37.apk.gz",
- "size": 6456260,
- "sha256": "019d98a0e3937a86a94888fec9feb4c059c55452d002e3889d0663721f1bc807",
- "notes": "Vitrin: oynatıcı ve kanal bandı Google TV tarzında; sekmeler sadeleşti.",
+ "versionCode": 124,
+ "versionName": "00.10.38",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.38.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.38.apk.gz",
+ "size": 6465428,
+ "sha256": "80b8fb3b412870179293f34a287a4b020900aac42e8b0eab97336f6531c0efee",
+ "notes": "Vitrin: kanallar kart şeklinde. Yetişkin kategoriler gizleme kapalıyken görünür; afişsiz yetişkin filmlere videodan kare.",
  "patches": {
-  "122": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-122-123.bin",
-   "from": "73877f0178f6435a93b6f6b1bc05f9615b9681b07b91c20065a2e7c891bcc62a",
-   "size": 495842
+  "123": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-123-124.bin",
+   "from": "019d98a0e3937a86a94888fec9feb4c059c55452d002e3889d0663721f1bc807",
+   "size": 680062
   }
  }
 }
