@@ -1,16 +1,16 @@
 {
- "versionCode": 132,
- "versionName": "00.10.46",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.46.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.46.apk.gz",
- "size": 6563702,
- "sha256": "19f91552b785dd18e237a7ecc5ff93a98e8781fa915298f5dac36a8c1b867055",
- "notes": "Grup menüsünde 'Kanal resimlerini şimdi al'. Tek bağlantılı hesapta otomatik yayın açılmaz. Logo zaman aşımı düzeltmesi, doğru kalan süre.",
+ "versionCode": 133,
+ "versionName": "00.10.47",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.47.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.47.apk.gz",
+ "size": 6715341,
+ "sha256": "88fc49c335a43f7be05b812a8de426d35eb8d4025ecbc0a7512e4b847fd0eeef",
+ "notes": "Logosu olmayan kanallar için uygulama içi logo arşivi (ad + ülke eşleşmesi, IPTV bağlantısı harcamaz)",
  "patches": {
-  "131": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-131-132.bin",
-   "from": "6148df3cb8c096b19f94e67620277c52616821e32ba00084af300c69c4dc1ebd",
-   "size": 561725
+  "132": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-132-133.bin",
+   "from": "19f91552b785dd18e237a7ecc5ff93a98e8781fa915298f5dac36a8c1b867055",
+   "size": 747469
   }
  }
 }
