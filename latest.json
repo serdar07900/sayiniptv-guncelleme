@@ -1,16 +1,16 @@
 {
- "versionCode": 103,
- "versionName": "00.10.17",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.17.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.17.apk.gz",
- "size": 6378256,
- "sha256": "2dfa9f57fcacb4d0585379cb46457e61eef808fc10c4974945a48925eeb916ca",
- "notes": "Tema seçici çökmesi ve kayıt indirme düzeltildi",
+ "versionCode": 104,
+ "versionName": "00.10.18",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.18.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.18.apk.gz",
+ "size": 6378596,
+ "sha256": "9c5f96e81ecd10c6f11c3aa2a759ab0003376dd6f675afc40cebd6bea58c1bf8",
+ "notes": "Çocuk profilinde ekran koruyucu; dokunmatik gösterge düzeltmesi",
  "patches": {
-  "102": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-102-103.bin",
-   "from": "e567a94c8293c800d8d9b2193665446b90a24a2c3b4ca0a7026afb7d821f560e",
-   "size": 273697
+  "103": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-103-104.bin",
+   "from": "2dfa9f57fcacb4d0585379cb46457e61eef808fc10c4974945a48925eeb916ca",
+   "size": 280798
   }
  }
 }
