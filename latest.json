@@ -1,16 +1,16 @@
 {
- "versionCode": 117,
- "versionName": "00.10.31",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.31.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.31.apk.gz",
- "size": 6427961,
- "sha256": "e6320698725a5d7befd2a5a41d0845bdd5f04eb849568759cb6257b28d9b5e1e",
- "notes": "Yenilikler ve Hakkında pencereleri telefon ekranına sığıyor.",
+ "versionCode": 118,
+ "versionName": "00.10.32",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.32.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.32.apk.gz",
+ "size": 6430515,
+ "sha256": "1ed0109aac2688243c763b8f1c8c6cbae3c5e4ce3ef3fab3b1b3cfbbc16241e1",
+ "notes": "Vitrin arayüzü Google TV tarzına geçti.",
  "patches": {
-  "116": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-116-117.bin",
-   "from": "5b5ac28bb610daad4b2c7b5154a4bd725cb429500f1937e72fb788718cd0f8a2",
-   "size": 444231
+  "117": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-117-118.bin",
+   "from": "e6320698725a5d7befd2a5a41d0845bdd5f04eb849568759cb6257b28d9b5e1e",
+   "size": 436953
   }
  }
 }
