@@ -1,16 +1,16 @@
 {
- "versionCode": 137,
- "versionName": "00.10.51",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.51.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.51.apk.gz",
- "size": 6797486,
- "sha256": "e6c0668910031bee0b33657bcb31b5edd0728183e6f939670c5ce6e22641f100",
- "notes": "Google ile giriş: telefonun kendi hesap seçme penceresi",
+ "versionCode": 138,
+ "versionName": "00.10.52",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.52.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.52.apk.gz",
+ "size": 6798843,
+ "sha256": "520503d3eb9e02976fe4da4e3d1548f42326f40cc82390340302d1b5b432b59a",
+ "notes": "Google girişi takılırsa sebebini gösterir",
  "patches": {
-  "136": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-136-137.bin",
-   "from": "c312e257f46a537662876d10b2497dbb619473b089314204858134366cac1481",
-   "size": 799331
+  "137": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-137-138.bin",
+   "from": "e6c0668910031bee0b33657bcb31b5edd0728183e6f939670c5ce6e22641f100",
+   "size": 383510
   }
  }
 }
