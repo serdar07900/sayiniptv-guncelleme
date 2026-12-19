@@ -1,16 +1,16 @@
 {
- "versionCode": 128,
- "versionName": "00.10.42",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.42.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.42.apk.gz",
- "size": 6522467,
- "sha256": "9216db07318cf768ac0beea0b941ea2e2a6d8f3e139fb7271d9ba3cb9d3c92ec",
- "notes": "Bekleme ekranı kaldırıldı, her şey arka planda. Yalnız yeni eklenenler indirilir. Tüm kanallara simge, yetişkin filmlere afiş.",
+ "versionCode": 129,
+ "versionName": "00.10.43",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.43.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.43.apk.gz",
+ "size": 6527680,
+ "sha256": "1efb2c28f4a814be05324bd18885f916d3307062014357b672b5fba82816434c",
+ "notes": "Kanal görüntüleri düzeltmesi: yönlendirmeli yayınlar, bağlantı sınırlı hesaplar, hata sebebi altta.",
  "patches": {
-  "127": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-127-128.bin",
-   "from": "0ff22bd72500660f94badee7a5600a260a571603035e020f119b9fc38146fee1",
-   "size": 592379
+  "128": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-128-129.bin",
+   "from": "9216db07318cf768ac0beea0b941ea2e2a6d8f3e139fb7271d9ba3cb9d3c92ec",
+   "size": 551613
   }
  }
 }
