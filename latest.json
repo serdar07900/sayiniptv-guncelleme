@@ -1,16 +1,16 @@
 {
- "versionCode": 105,
- "versionName": "00.10.19",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.19.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.19.apk.gz",
- "size": 6379617,
- "sha256": "d7dd6a958952ec662e53a522daaa7625d93dd20efc178c11e975b0703f6b54ad",
- "notes": "Ebeveyn kilidi: arama ve sesli komut kilitli kanalları açmıyor",
+ "versionCode": 106,
+ "versionName": "00.10.20",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.20.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.20.apk.gz",
+ "size": 6381473,
+ "sha256": "f353bfd9a111f11b588e7e68f69e26fc13ecc10228b53d3f53343b593b675c2b",
+ "notes": "Ebeveyn kilidi: son izlenenler, favoriler ve ana sayfa kilitli kanalları açmıyor",
  "patches": {
-  "104": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-104-105.bin",
-   "from": "9c5f96e81ecd10c6f11c3aa2a759ab0003376dd6f675afc40cebd6bea58c1bf8",
-   "size": 348830
+  "105": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-105-106.bin",
+   "from": "d7dd6a958952ec662e53a522daaa7625d93dd20efc178c11e975b0703f6b54ad",
+   "size": 363066
   }
  }
 }
