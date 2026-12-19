@@ -1,16 +1,16 @@
 {
- "versionCode": 113,
- "versionName": "00.10.27",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.27.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.27.apk.gz",
- "size": 6405204,
- "sha256": "6d131ed10bb21764fd24294188715f3a47242d500aadb8b5880757c62b4939ed",
- "notes": "Tüm uygulama denetlendi; M3U başlıklı adresler, yedek, kayıt, hatırlatıcı ve oynatıcı hataları düzeltildi",
+ "versionCode": 114,
+ "versionName": "00.10.28",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.28.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.28.apk.gz",
+ "size": 6405769,
+ "sha256": "7d958f296da421db08db5453e9b7a903bc7585c23ae79d9e158a3646bf542e7d",
+ "notes": "Durdurulan ya da sinyal bulunamayan uydu kanalına yeniden basınca yayın artık yeniden açılıyor.",
  "patches": {
-  "112": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-112-113.bin",
-   "from": "4f4cb51cc1502e2a639b640d1d40b75a2dee18664089bd22ba33ba8ac6779501",
-   "size": 566863
+  "113": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-113-114.bin",
+   "from": "6d131ed10bb21764fd24294188715f3a47242d500aadb8b5880757c62b4939ed",
+   "size": 336549
   }
  }
 }
