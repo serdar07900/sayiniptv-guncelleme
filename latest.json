@@ -1,16 +1,16 @@
 {
- "versionCode": 122,
- "versionName": "00.10.36",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.36.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.36.apk.gz",
- "size": 6452707,
- "sha256": "73877f0178f6435a93b6f6b1bc05f9615b9681b07b91c20065a2e7c891bcc62a",
- "notes": "Vitrin arayüzünde Ayarlar'a basınca kapanma düzeltildi.",
+ "versionCode": 123,
+ "versionName": "00.10.37",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.37.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.37.apk.gz",
+ "size": 6456260,
+ "sha256": "019d98a0e3937a86a94888fec9feb4c059c55452d002e3889d0663721f1bc807",
+ "notes": "Vitrin: oynatıcı ve kanal bandı Google TV tarzında; sekmeler sadeleşti.",
  "patches": {
-  "121": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-121-122.bin",
-   "from": "7ffbcd8e891b00322dfa44b9bbe33906a639b7bc4d9818ec5e9de18c8c6f59b9",
-   "size": 433553
+  "122": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-122-123.bin",
+   "from": "73877f0178f6435a93b6f6b1bc05f9615b9681b07b91c20065a2e7c891bcc62a",
+   "size": 495842
   }
  }
 }
