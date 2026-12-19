@@ -1,16 +1,16 @@
 {
- "versionCode": 135,
- "versionName": "00.10.49",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.49.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.49.apk.gz",
- "size": 6750387,
- "sha256": "2b1dfd443d1ff092213df958541d3bc08aeb95b83e341ed2a1c99768033bb2fd",
- "notes": "Google hesabıyla giriş: kaynaklar, favoriler ve ayarlar hesabınıza kendiliğinden kaydedilir",
+ "versionCode": 136,
+ "versionName": "00.10.50",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.50.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.50.apk.gz",
+ "size": 6751789,
+ "sha256": "c312e257f46a537662876d10b2497dbb619473b089314204858134366cac1481",
+ "notes": "Telefonda Google ile giriş tarayıcıda açılır",
  "patches": {
-  "134": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-134-135.bin",
-   "from": "cfcad5d097235bf6ab6a9671c82bc01b59ec2eeafd431d50d04e5bbd9abea139",
-   "size": 675521
+  "135": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-135-136.bin",
+   "from": "2b1dfd443d1ff092213df958541d3bc08aeb95b83e341ed2a1c99768033bb2fd",
+   "size": 554049
   }
  }
 }
