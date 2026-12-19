@@ -1,16 +1,16 @@
 {
- "versionCode": 146,
- "versionName": "00.10.60",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.60.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.60.apk.gz",
- "size": 6822827,
- "sha256": "2764fb71e87c15e8128a7259c90e0a359f9d88a9f327fe0424e1018d194c2153",
- "notes": "Film resimleri daha hızlı; hata taraması düzeltmeleri",
+ "versionCode": 147,
+ "versionName": "00.10.61",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.61.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.61.apk.gz",
+ "size": 6824025,
+ "sha256": "b8498786f3be2e18474449c4ad3de39c4032098f5427610a6ff68a763e5f3540",
+ "notes": "Hata taraması: küçük düzeltmeler",
  "patches": {
-  "145": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-145-146.bin",
-   "from": "63f3511df488a28000f46b0ef91a8b09c24ed677ce69dca86a54626d598cc067",
-   "size": 535004
+  "146": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-146-147.bin",
+   "from": "2764fb71e87c15e8128a7259c90e0a359f9d88a9f327fe0424e1018d194c2153",
+   "size": 398151
   }
  }
 }
