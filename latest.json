@@ -1,16 +1,16 @@
 {
- "versionCode": 129,
- "versionName": "00.10.43",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.43.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.43.apk.gz",
- "size": 6527680,
- "sha256": "1efb2c28f4a814be05324bd18885f916d3307062014357b672b5fba82816434c",
- "notes": "Kanal görüntüleri düzeltmesi: yönlendirmeli yayınlar, bağlantı sınırlı hesaplar, hata sebebi altta.",
+ "versionCode": 130,
+ "versionName": "00.10.44",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.44.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.44.apk.gz",
+ "size": 6529603,
+ "sha256": "f3fcba258dd326f651e1fd60a86114010c99ba297109a1e3bf69ce9b07e0c872",
+ "notes": "Altta yükleme çubuğu (yüzde, kalan süre). Güncellemeden sonra hazırlık hemen başlar.",
  "patches": {
-  "128": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-128-129.bin",
-   "from": "9216db07318cf768ac0beea0b941ea2e2a6d8f3e139fb7271d9ba3cb9d3c92ec",
-   "size": 551613
+  "129": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-129-130.bin",
+   "from": "1efb2c28f4a814be05324bd18885f916d3307062014357b672b5fba82816434c",
+   "size": 528029
   }
  }
 }
