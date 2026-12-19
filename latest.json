@@ -1,16 +1,16 @@
 {
- "versionCode": 101,
- "versionName": "00.10.15",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.15.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.15.apk.gz",
- "size": 6373246,
- "sha256": "4e080dbeb6d186429aaf694eccbb363856e6580a4d5c3c481ea756810c4beb14",
- "notes": "Kayıt hataları düzeltildi: aynı dakikada ikinci kayıt, boş kayıtlar, alıcı kaydı takılması, zamanlı kayıt alarm izni",
+ "versionCode": 102,
+ "versionName": "00.10.16",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.16.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.16.apk.gz",
+ "size": 6377920,
+ "sha256": "e567a94c8293c800d8d9b2193665446b90a24a2c3b4ca0a7026afb7d821f560e",
+ "notes": "Kanal geçişinde logo ekranı; aynı kanaldaki zamanlı kayıtlar birleşiyor",
  "patches": {
-  "100": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-100-101.bin",
-   "from": "29701cc7a1dd7a213286c9fa5e8903fff7abf930713ca8e89c95d9f45cfa8f5b",
-   "size": 469474
+  "101": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-101-102.bin",
+   "from": "4e080dbeb6d186429aaf694eccbb363856e6580a4d5c3c481ea756810c4beb14",
+   "size": 524226
   }
  }
 }
