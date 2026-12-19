@@ -1,16 +1,16 @@
 {
- "versionCode": 121,
- "versionName": "00.10.35",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.35.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.35.apk.gz",
- "size": 6452397,
- "sha256": "7ffbcd8e891b00322dfa44b9bbe33906a639b7bc4d9818ec5e9de18c8c6f59b9",
- "notes": "Vitrin arayüzünde film ve dizi detay sayfası da Google TV tarzında.",
+ "versionCode": 122,
+ "versionName": "00.10.36",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.36.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.36.apk.gz",
+ "size": 6452707,
+ "sha256": "73877f0178f6435a93b6f6b1bc05f9615b9681b07b91c20065a2e7c891bcc62a",
+ "notes": "Vitrin arayüzünde Ayarlar'a basınca kapanma düzeltildi.",
  "patches": {
-  "120": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-120-121.bin",
-   "from": "d8d79a8b828c56a2bfe5f0630877b08588ac4d54f34a026d0c988de16d582bd1",
-   "size": 316823
+  "121": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-121-122.bin",
+   "from": "7ffbcd8e891b00322dfa44b9bbe33906a639b7bc4d9818ec5e9de18c8c6f59b9",
+   "size": 433553
   }
  }
 }
