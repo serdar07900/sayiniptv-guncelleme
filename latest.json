@@ -1,16 +1,16 @@
 {
- "versionCode": 112,
- "versionName": "00.10.26",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.26.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.26.apk.gz",
- "size": 6397867,
- "sha256": "4f4cb51cc1502e2a639b640d1d40b75a2dee18664089bd22ba33ba8ac6779501",
- "notes": "Eski (Android 5-6) TV kutularında kayıt sırasında çökme düzeltildi",
+ "versionCode": 113,
+ "versionName": "00.10.27",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.27.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.27.apk.gz",
+ "size": 6405204,
+ "sha256": "6d131ed10bb21764fd24294188715f3a47242d500aadb8b5880757c62b4939ed",
+ "notes": "Tüm uygulama denetlendi; M3U başlıklı adresler, yedek, kayıt, hatırlatıcı ve oynatıcı hataları düzeltildi",
  "patches": {
-  "111": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-111-112.bin",
-   "from": "4d44c4d5f2ce2e3858af3024e650a93fb969e2e11f917265f1efa8bea52c3346",
-   "size": 280537
+  "112": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-112-113.bin",
+   "from": "4f4cb51cc1502e2a639b640d1d40b75a2dee18664089bd22ba33ba8ac6779501",
+   "size": 566863
   }
  }
 }
