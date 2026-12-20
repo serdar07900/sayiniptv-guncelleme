@@ -1,16 +1,16 @@
 {
- "versionCode": 175,
- "versionName": "00.10.89",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.89.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.89.apk.gz",
- "size": 6983107,
- "sha256": "e579589604dd9931a4036abb419f55de5e491e27c06b7eb777bd2ea6a3d4b285",
- "notes": "Yeni: Ayarlar > Yardım > Açılış tanılama. TV açılırken uygulamanın ne zaman ve neden açıldığını gösterir.",
+ "versionCode": 176,
+ "versionName": "00.10.90",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.90.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.90.apk.gz",
+ "size": 7003705,
+ "sha256": "59ed47757895f4f39b8cb55ee9cf9479f08d5af6da3f1f2e46328d70501ae280",
+ "notes": "Televizyon satırı: Wi-Fi, Bluetooth, ekran/ses/TV ayarı kısayolları ve internet hız testi (yalnız TV)",
  "patches": {
-  "174": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-174-175.bin",
-   "from": "57417a99f4725789ba8ccc649ac9f95c6bbad94144ae76f6b2d07e90df68032e",
-   "size": 569619
+  "175": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-175-176.bin",
+   "from": "e579589604dd9931a4036abb419f55de5e491e27c06b7eb777bd2ea6a3d4b285",
+   "size": 794247
   }
  }
 }
