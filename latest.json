@@ -1,16 +1,16 @@
 {
- "versionCode": 188,
- "versionName": "00.10.102",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.102.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.102.apk.gz",
- "size": 7060300,
- "sha256": "985bcafb51007d80dc7eb99e4e184a8c1b47c8dbc8d180f0feef03d7b585375b",
- "notes": "Görüntü donup ses sürüyorsa uygulama o kanalı kendiliğinden yazılım çözücüyle yeniden açar ve hatırlar.",
+ "versionCode": 189,
+ "versionName": "00.10.103",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.103.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.103.apk.gz",
+ "size": 7061640,
+ "sha256": "a1e7df6f7587963f710cac39a4cb3020b0728a1c6c5b764d17d47e094c39dcbf",
+ "notes": "Ana sayfa çökmesi düzeltildi. Ses çubuğu izni ekranı açılmayan TV'lerde yedek yollar eklendi.",
  "patches": {
-  "187": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-187-188.bin",
-   "from": "26a6599eef81d316e35cd328fd04dda717d519204b69260112c4ae332b5fe729",
-   "size": 565920
+  "188": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-188-189.bin",
+   "from": "985bcafb51007d80dc7eb99e4e184a8c1b47c8dbc8d180f0feef03d7b585375b",
+   "size": 351684
   }
  }
 }
