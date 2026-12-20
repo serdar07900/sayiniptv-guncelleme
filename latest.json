@@ -1,16 +1,16 @@
 {
- "versionCode": 183,
- "versionName": "00.10.97",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.97.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.97.apk.gz",
- "size": 7031458,
- "sha256": "6d29c2d2a0cbf3d909e397a5b5ebf019bf7f352f312c1c5b852115f76ad36cde",
- "notes": "Canlı durum güncellemesi, Bluetooth bağlı cihaz, ses çubuğu süresi ayarı ve servisi içeriden kapatma",
+ "versionCode": 184,
+ "versionName": "00.10.98",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.98.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.98.apk.gz",
+ "size": 7033048,
+ "sha256": "5228c65fcb24cfafe9728cf4734d0f0dfa47a4d4f21dacdcdb11e469e83a7346",
+ "notes": "TV: ses çubuğu için ilk açılışta İzin ver kutusu",
  "patches": {
-  "181": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-181-183.bin",
-   "from": "aaca47e93650c7f6c68d74527e9e1be5546b302e60c9fdca8a5d1076f671d3bd",
-   "size": 665702
+  "183": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-183-184.bin",
+   "from": "6d29c2d2a0cbf3d909e397a5b5ebf019bf7f352f312c1c5b852115f76ad36cde",
+   "size": 396314
   }
  }
 }
