@@ -1,16 +1,16 @@
 {
- "versionCode": 165,
- "versionName": "00.10.79",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.79.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.79.apk.gz",
- "size": 6882965,
- "sha256": "2cea098b2b1bebafb9ffb661f72f66e4bc976e0251b4129e0d1053f1520efdb8",
- "notes": "Çok sayıda hata düzeltmesi: bağlantı kopunca film oynatıcı yeniden dener, duraklatılan yayın korunur, ebeveyn kilidi güçlendirildi, yayın akışı kendiliğinden yenilenir, yedek DNS her yerde, indirme/kayıt sorunları giderildi",
+ "versionCode": 166,
+ "versionName": "00.10.80",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.80.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.80.apk.gz",
+ "size": 6893727,
+ "sha256": "bf81b7530efdf2452cf531966e51415eac5100549fa8c63a0c02243cfc814502",
+ "notes": "Güvenlik ve çocuk profili düzeltmeleri: kilitli gruplar ana sayfa raflarında gizli, profil silme temizliği, çocuk profilinde grup menüsü, İndirilenler ve öneriler kapalı, daha hızlı logo yükleme",
  "patches": {
-  "164": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-164-165.bin",
-   "from": "f2950f251b6e08ae318b4eeaa13fb41f115b3f3127b32c53275b55460bf2f99f",
-   "size": 727545
+  "165": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-165-166.bin",
+   "from": "2cea098b2b1bebafb9ffb661f72f66e4bc976e0251b4129e0d1053f1520efdb8",
+   "size": 646189
   }
  }
 }
