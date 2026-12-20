@@ -1,16 +1,16 @@
 {
- "versionCode": 177,
- "versionName": "00.10.91",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.91.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.91.apk.gz",
- "size": 7006993,
- "sha256": "a96d5920986393093aa69ba828e9597a4ee4e6fdb6ca025285093d8963f92e8e",
- "notes": "Telefonda pil ve bağlantı kutusu; TV'de Televizyon satırı (Wi-Fi, Bluetooth, hız testi)",
+ "versionCode": 179,
+ "versionName": "00.10.93",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.93.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.93.apk.gz",
+ "size": 7017141,
+ "sha256": "e9fb95f9081977ab9c57a83a27fcf2098467a97ae424eb57ef7cd953e2c74bd1",
+ "notes": "Ses çubuğu: sağ kenarda dikey, her uygulamada (erişilebilirlik izniyle), tema renginde; TV Televizyon satırı ve telefon pil kutusu",
  "patches": {
-  "176": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-176-177.bin",
-   "from": "59ed47757895f4f39b8cb55ee9cf9479f08d5af6da3f1f2e46328d70501ae280",
-   "size": 571220
+  "177": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-177-179.bin",
+   "from": "a96d5920986393093aa69ba828e9597a4ee4e6fdb6ca025285093d8963f92e8e",
+   "size": 759526
   }
  }
 }
