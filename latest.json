@@ -1,16 +1,16 @@
 {
- "versionCode": 193,
- "versionName": "00.10.107",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.107.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.107.apk.gz",
- "size": 7065901,
- "sha256": "0d4d996f6710480d513b9d8b5905a5696fd9ff90462454a0bb3a11e7868786ab",
- "notes": "Ses tuşu artık varsayılan olarak TV tarafından yönetilir, ses kesin değişir. Ana sayfa ilk odak üst satırda. Ses çubuğu izni yol gösterir.",
+ "versionCode": 194,
+ "versionName": "00.10.108",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.108.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.108.apk.gz",
+ "size": 7067473,
+ "sha256": "066e3fd6135d689952ec8a40e37951c375a1a594e52b0ad401aa0deede53eaa7",
+ "notes": "Ses çubuğu: ses değişince çubuk gösterilir; Kumsal TV yönetsin modu sistemin ses yolunu kullanır; Ayarlar'da tanılama sayacı.",
  "patches": {
-  "191": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-191-193.bin",
-   "from": "86c37e80cbc41760f7b6ffd44350def1d21e21e0cbd36b72e0394e6830f9b54d",
-   "size": 536785
+  "193": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-193-194.bin",
+   "from": "0d4d996f6710480d513b9d8b5905a5696fd9ff90462454a0bb3a11e7868786ab",
+   "size": 590333
   }
  }
 }
