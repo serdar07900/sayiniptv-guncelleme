@@ -1,16 +1,16 @@
 {
- "versionCode": 166,
- "versionName": "00.10.80",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.80.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.80.apk.gz",
- "size": 6893727,
- "sha256": "bf81b7530efdf2452cf531966e51415eac5100549fa8c63a0c02243cfc814502",
- "notes": "Güvenlik ve çocuk profili düzeltmeleri: kilitli gruplar ana sayfa raflarında gizli, profil silme temizliği, çocuk profilinde grup menüsü, İndirilenler ve öneriler kapalı, daha hızlı logo yükleme",
+ "versionCode": 167,
+ "versionName": "00.10.81",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.81.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.81.apk.gz",
+ "size": 6941525,
+ "sha256": "e009c606b61f3f0a3dcf6e66902ba0751ad7c55256f98661f15a7093ebf24354",
+ "notes": "Yeni: Maç araçları — radyo spikeriyle izle, heyecan anları (gol işaretleri), yayın gecikmesi / spoiler kalkanı",
  "patches": {
-  "165": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-165-166.bin",
-   "from": "2cea098b2b1bebafb9ffb661f72f66e4bc976e0251b4129e0d1053f1520efdb8",
-   "size": 646189
+  "166": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-166-167.bin",
+   "from": "bf81b7530efdf2452cf531966e51415eac5100549fa8c63a0c02243cfc814502",
+   "size": 715805
   }
  }
 }
