@@ -1,16 +1,16 @@
 {
- "versionCode": 173,
- "versionName": "00.10.87",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.87.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.87.apk.gz",
- "size": 6969738,
- "sha256": "58dfece120ac609ee271942a68991e5284bfd17c592b98b00c91fc64928dae5b",
- "notes": "TV'de Kumsal TV'yi ana ekran olarak kullanabilirsiniz (Ayarlar > Yardım). Ana sayfada Uygulamalar satırı. Telefonda değişiklik yok.",
+ "versionCode": 174,
+ "versionName": "00.10.88",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.88.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.88.apk.gz",
+ "size": 6974839,
+ "sha256": "57417a99f4725789ba8ccc649ac9f95c6bbad94144ae76f6b2d07e90df68032e",
+ "notes": "TV ana ekranında Uygulamalar satırı en üstte; uygulamayı ana sayfadan kaldırma, bilgi ve silme menüsü; TV afişli uygulama kartları.",
  "patches": {
-  "172": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-172-173.bin",
-   "from": "9d7195abca0a95b90de79070e39f1a1eed8a5a0a84a98c190dd2990fed33127d",
-   "size": 623887
+  "173": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-173-174.bin",
+   "from": "58dfece120ac609ee271942a68991e5284bfd17c592b98b00c91fc64928dae5b",
+   "size": 572713
   }
  }
 }
