@@ -1,16 +1,16 @@
 {
- "versionCode": 181,
- "versionName": "00.10.95",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.95.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.95.apk.gz",
- "size": 7022873,
- "sha256": "aaca47e93650c7f6c68d74527e9e1be5546b302e60c9fdca8a5d1076f671d3bd",
- "notes": "Televizyon satırında Kaynak kutusu: Android ve HDMI/AV girişleri",
+ "versionCode": 183,
+ "versionName": "00.10.97",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.97.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.97.apk.gz",
+ "size": 7031458,
+ "sha256": "6d29c2d2a0cbf3d909e397a5b5ebf019bf7f352f312c1c5b852115f76ad36cde",
+ "notes": "Canlı durum güncellemesi, Bluetooth bağlı cihaz, ses çubuğu süresi ayarı ve servisi içeriden kapatma",
  "patches": {
-  "180": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-180-181.bin",
-   "from": "71db2e39e3306cb87c6f751f7ee265f20b2c9d73eb1f05e0ff4df0549860b125",
-   "size": 440294
+  "181": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-181-183.bin",
+   "from": "aaca47e93650c7f6c68d74527e9e1be5546b302e60c9fdca8a5d1076f671d3bd",
+   "size": 665702
   }
  }
 }
