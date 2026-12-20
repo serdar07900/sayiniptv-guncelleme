@@ -1,16 +1,16 @@
 {
- "versionCode": 167,
- "versionName": "00.10.81",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.81.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.81.apk.gz",
- "size": 6941525,
- "sha256": "e009c606b61f3f0a3dcf6e66902ba0751ad7c55256f98661f15a7093ebf24354",
- "notes": "Yeni: Maç araçları — radyo spikeriyle izle, heyecan anları (gol işaretleri), yayın gecikmesi / spoiler kalkanı",
+ "versionCode": 168,
+ "versionName": "00.10.82",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.82.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.82.apk.gz",
+ "size": 6951538,
+ "sha256": "037ae0f61397b83139f9e79724b4a1a275f619871c1e54ff4093507f748b3e52",
+ "notes": "Yeni görünüm: Cam (sinema vitrini) — Ayarlar → Arayüz → Cam",
  "patches": {
-  "166": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-166-167.bin",
-   "from": "bf81b7530efdf2452cf531966e51415eac5100549fa8c63a0c02243cfc814502",
-   "size": 715805
+  "167": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-167-168.bin",
+   "from": "e009c606b61f3f0a3dcf6e66902ba0751ad7c55256f98661f15a7093ebf24354",
+   "size": 693543
   }
  }
 }
