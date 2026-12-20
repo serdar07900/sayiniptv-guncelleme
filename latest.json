@@ -1,16 +1,16 @@
 {
- "versionCode": 171,
- "versionName": "00.10.85",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.85.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.85.apk.gz",
- "size": 6955869,
- "sha256": "f11548eee9a3c682e64ac709524f92eff2c195ae857f277973d8f98fc3260c11",
- "notes": "Canlı TV'de üst sekmeler artık önizleme yüzünden sola kaymıyor; her sayfada aynı yerde.",
+ "versionCode": 172,
+ "versionName": "00.10.86",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.86.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.86.apk.gz",
+ "size": 6960286,
+ "sha256": "9d7195abca0a95b90de79070e39f1a1eed8a5a0a84a98c190dd2990fed33127d",
+ "notes": "Ana sayfa baştan düzenlendi; her görünümün (Sade, Vitrin, Cam) kendi düzeni var.",
  "patches": {
-  "170": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-170-171.bin",
-   "from": "fd5e0703a89b32a4ab45e46aa0d844a990dcd8c81ad99231fddcbf199f10b7a9",
-   "size": 365691
+  "171": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-171-172.bin",
+   "from": "f11548eee9a3c682e64ac709524f92eff2c195ae857f277973d8f98fc3260c11",
+   "size": 612313
   }
  }
 }
