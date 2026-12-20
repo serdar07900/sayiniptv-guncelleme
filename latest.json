@@ -1,16 +1,16 @@
 {
- "versionCode": 180,
- "versionName": "00.10.94",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.94.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.94.apk.gz",
- "size": 7020004,
- "sha256": "71db2e39e3306cb87c6f751f7ee265f20b2c9d73eb1f05e0ff4df0549860b125",
- "notes": "Uygulamalar satırında sıra değiştirme (sola/sağa taşı, en başa al, sıfırla)",
+ "versionCode": 181,
+ "versionName": "00.10.95",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.95.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.95.apk.gz",
+ "size": 7022873,
+ "sha256": "aaca47e93650c7f6c68d74527e9e1be5546b302e60c9fdca8a5d1076f671d3bd",
+ "notes": "Televizyon satırında Kaynak kutusu: Android ve HDMI/AV girişleri",
  "patches": {
-  "179": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-179-180.bin",
-   "from": "e9fb95f9081977ab9c57a83a27fcf2098467a97ae424eb57ef7cd953e2c74bd1",
-   "size": 433328
+  "180": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-180-181.bin",
+   "from": "71db2e39e3306cb87c6f751f7ee265f20b2c9d73eb1f05e0ff4df0549860b125",
+   "size": 440294
   }
  }
 }
