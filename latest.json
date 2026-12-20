@@ -1,16 +1,16 @@
 {
- "versionCode": 185,
- "versionName": "00.10.99",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.99.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.99.apk.gz",
- "size": 7037605,
- "sha256": "0ab9c128c7ef0feb7ac5ea95f9c5b225515379be053345c88ecf533e332ff498",
- "notes": "Çocuk sayfasında önerilen film bannerı; çocuk süzgeci sıkılaştırıldı (Disney+ genel ve Anime çocuk sayılmaz)",
+ "versionCode": 187,
+ "versionName": "00.10.101",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.101.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.101.apk.gz",
+ "size": 7058338,
+ "sha256": "26a6599eef81d316e35cd328fd04dda717d519204b69260112c4ae332b5fe729",
+ "notes": "Pil kutusu Sade görünümde de; Ayarlar > OYNATICI > Yayın tanılama",
  "patches": {
-  "184": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-184-185.bin",
-   "from": "5228c65fcb24cfafe9728cf4734d0f0dfa47a4d4f21dacdcdb11e469e83a7346",
-   "size": 552520
+  "185": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-185-187.bin",
+   "from": "0ab9c128c7ef0feb7ac5ea95f9c5b225515379be053345c88ecf533e332ff498",
+   "size": 727330
   }
  }
 }
