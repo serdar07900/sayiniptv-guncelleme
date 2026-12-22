@@ -1,16 +1,21 @@
 {
- "versionCode": 205,
- "versionName": "00.10.116",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.116.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.116.apk.gz",
- "size": 7069132,
- "sha256": "82587302cd4855f76b66120a324eda735a3c77811b23cb045495c6e5e7bfb00e",
- "notes": "IPTV donması düzeltildi: izlerken arkada ikinci yayın bağlantısı açılmaz, yayın koparsa kendiliğinden yeniden bağlanır. Ayarlar baştan düzenlendi. Televizyona özel bölümler telefondan tamamen çıkarıldı.",
+ "versionCode": 207,
+ "versionName": "00.10.117",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.117.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.117.apk.gz",
+ "size": 7067275,
+ "sha256": "1f9c4642a29cfdcfa5ea79de9eb60c3d6cf7e385bbd6f36fc0888e77c3de30db",
+ "notes": "Ayarlar'ın görünüşü yenilendi: simgesiz, sade ve kısa satırlar. Soldaki bölüm adları artık kesilmez.",
  "patches": {
+  "205": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-205-207.bin",
+   "from": "82587302cd4855f76b66120a324eda735a3c77811b23cb045495c6e5e7bfb00e",
+   "size": 416943
+  },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-205.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-207.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 669593
+   "size": 740338
   }
  }
 }
