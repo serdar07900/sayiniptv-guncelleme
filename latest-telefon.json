@@ -1,21 +1,21 @@
 {
- "versionCode": 212,
- "versionName": "00.10.120",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.120.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.120.apk.gz",
- "size": 7022233,
- "sha256": "3596b93ba40abbe3bc9f97caada4d87dd4281c4a43ad5f9888b9aa1308ee69d3",
- "notes": "Güvenli Klasör'de uygulamanın kaybolup yalnız sesinin kalması önlendi. Güncelleme penceresi yayın izlerken açılmaz.",
+ "versionCode": 214,
+ "versionName": "00.10.121",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.121.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.121.apk.gz",
+ "size": 7023959,
+ "sha256": "d4656ed9e4202db5da3088a9ce49b26c2e1963f124cc03aa1659d5b8838b70b8",
+ "notes": "Zayıf TV'lerde ana sayfa ve listeler hafifledi. Donduğu için yazılıma alınan kanallar yeniden video çipiyle denenir.",
  "patches": {
-  "210": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-210-212.bin",
-   "from": "7ee0d8170bc44adc8f1daa1c83287243c23bdc1196a1a13ea6eb56786b9eb9d8",
-   "size": 395479
+  "212": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-212-214.bin",
+   "from": "3596b93ba40abbe3bc9f97caada4d87dd4281c4a43ad5f9888b9aa1308ee69d3",
+   "size": 580414
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-212.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-214.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 866850
+   "size": 857212
   }
  }
 }
