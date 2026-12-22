@@ -1,21 +1,21 @@
 {
- "versionCode": 231,
- "versionName": "00.10.129",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.129.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.129.apk.gz",
- "size": 7054748,
- "sha256": "8f68354a1275cc9c164a65dfed78eeed36e7b9dbf2f676edefe1101462acefa0",
- "notes": "Kısa donmalar azaldı: yayın kopunca eldeki görüntü bitene kadar kaldığı kareye yetişilir.",
+ "versionCode": 233,
+ "versionName": "00.10.130",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.130.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.130.apk.gz",
+ "size": 7055260,
+ "sha256": "71d2d5637db74d48ff6e393a5e508da6f67b2e2ccef4145ff617bdd17c715232",
+ "notes": "Telefon: Güvenli Klasör'de uygulama içinden güncelleme düzeltildi. Kurulum yarıda kalırsa uyarı görünür.",
  "patches": {
-  "229": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-229-231.bin",
-   "from": "71546daf64d410f083bb37c59686f516ef2d3597a24343882f4bc4fd62b5fbb7",
-   "size": 409049
+  "231": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-231-233.bin",
+   "from": "8f68354a1275cc9c164a65dfed78eeed36e7b9dbf2f676edefe1101462acefa0",
+   "size": 491544
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-231.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-233.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 895644
+   "size": 918376
   }
  },
  "minCode": 225
