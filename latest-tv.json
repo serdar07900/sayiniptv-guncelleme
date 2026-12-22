@@ -1,21 +1,21 @@
 {
- "versionCode": 221,
- "versionName": "00.10.124",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.124.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.124.apk.gz",
- "size": 7033612,
- "sha256": "b093dadcc2c74249d8a45dad0db72bfdeec7254ea7c4156a83f253be771e15cf",
- "notes": "ÖNEMLİ: Yayın kesilince kanal değiştirmeye gerek kalmadan asıl kanala döner ve daha sık yeniden bağlanır. Kurmanız önerilir.",
+ "versionCode": 223,
+ "versionName": "00.10.125",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.125.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.125.apk.gz",
+ "size": 7043096,
+ "sha256": "47bcf55a3378152e8f4717f1451cc94c4754f243a08e279ceda164aea0c3c44d",
+ "notes": "TV ana sayfası küçüldü (Ayarlar > Ana sayfa boyu), Uygulamalar satırına + Uygulama ekle geldi, önemli düzeltmeler için zorunlu güncelleme desteği eklendi.",
  "patches": {
-  "219": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-219-221.bin",
-   "from": "77fb9d3e3ac2904979b63508ce022ef590d4b940ad63db83f3a07384b9b5ffba",
-   "size": 378962
+  "221": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-221-223.bin",
+   "from": "b093dadcc2c74249d8a45dad0db72bfdeec7254ea7c4156a83f253be771e15cf",
+   "size": 674352
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-221.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-223.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 890134
+   "size": 915968
   }
  }
 }
