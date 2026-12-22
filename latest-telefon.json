@@ -1,21 +1,21 @@
 {
- "versionCode": 226,
- "versionName": "00.10.127",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.127.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.127.apk.gz",
- "size": 7045745,
- "sha256": "f39f7cb891d36fff6c41a44959665dfe8d13f422f62edb1fdcdf856a50040ff9",
- "notes": "Kısa donmalar: IPTV yayını kopunca arka planda hemen yeniden bağlanılır ve kaldığı kareden sürer.",
+ "versionCode": 228,
+ "versionName": "00.10.128",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.128.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.128.apk.gz",
+ "size": 7046173,
+ "sha256": "11df6f23fd41a71e86d132e5c907a22c1b24409dbcd7c417043846349d4b8afb",
+ "notes": "Düzeltme: kopan yayın birleştirilemezse donma uzayabiliyordu; artık hemen temiz bir bağlantı kurulur.",
  "patches": {
-  "224": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-224-226.bin",
-   "from": "3ce4bbeee7cbfdaf4a77b6c35d78124eb3fd70509e7d0c2826bb748c6eccda20",
-   "size": 549460
+  "226": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-226-228.bin",
+   "from": "f39f7cb891d36fff6c41a44959665dfe8d13f422f62edb1fdcdf856a50040ff9",
+   "size": 515364
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-226.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-228.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 907499
+   "size": 908345
   }
  },
  "minCode": 224
