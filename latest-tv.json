@@ -1,21 +1,21 @@
 {
- "versionCode": 217,
- "versionName": "00.10.122",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.122.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.122.apk.gz",
- "size": 7032233,
- "sha256": "f03d61d5d28d9809f66b5d83d51fcd339e79d868bcc122cdd741709ead67acc5",
- "notes": "Zayıf TV'lerde ana sayfa kaydırması hafifletildi. Yenilikler penceresinde başlıklar okunuyor.",
+ "versionCode": 219,
+ "versionName": "00.10.123",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.123.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.123.apk.gz",
+ "size": 7032463,
+ "sha256": "77fb9d3e3ac2904979b63508ce022ef590d4b940ad63db83f3a07384b9b5ffba",
+ "notes": "Arabellek ayarındaki yazı düzeltildi: Donmasın seçeneği kısa kesintiler içindir, yayın biraz geriden gelir.",
  "patches": {
-  "215": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-215-217.bin",
-   "from": "367fd4baf3ac6880319c3728fe07d190e29d47be0ba3f04fc5dea70b9e9bed9e",
-   "size": 612135
+  "217": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-217-219.bin",
+   "from": "f03d61d5d28d9809f66b5d83d51fcd339e79d868bcc122cdd741709ead67acc5",
+   "size": 268107
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-217.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-219.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 891006
+   "size": 885322
   }
  }
 }
