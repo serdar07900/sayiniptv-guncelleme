@@ -1,21 +1,21 @@
 {
- "versionCode": 209,
- "versionName": "00.10.118",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.118.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.118.apk.gz",
- "size": 7067473,
- "sha256": "d2c9379889991b2520e201e44f927db6931c53d959ea87191a309cfcaa125620",
- "notes": "Telefonda güncelleme yine uygulamanın içinden iner ve kurulur, tarayıcı açılmaz.",
+ "versionCode": 211,
+ "versionName": "00.10.119",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.119.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.119.apk.gz",
+ "size": 7027854,
+ "sha256": "e4e3c558431b760a4b00876e8af4c434dfd626cd20fb602222cad905a043b9b3",
+ "notes": "Kullanılmayan özellikler kaldırıldı, menüler sadeleşti. Yeni: Anlatımı değiştir (sesi radyodan ya da başka kanaldan alma).",
  "patches": {
-  "207": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-207-209.bin",
-   "from": "1f9c4642a29cfdcfa5ea79de9eb60c3d6cf7e385bbd6f36fc0888e77c3de30db",
-   "size": 280330
+  "209": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-209-211.bin",
+   "from": "d2c9379889991b2520e201e44f927db6931c53d959ea87191a309cfcaa125620",
+   "size": 713913
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-209.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-211.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 740491
+   "size": 826493
   }
  }
 }
