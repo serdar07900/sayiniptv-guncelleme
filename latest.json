@@ -1,16 +1,16 @@
 {
- "versionCode": 200,
- "versionName": "00.10.114",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.114.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.114.apk.gz",
- "size": 7063718,
- "sha256": "5af78f5238ce54a3d7b3b1b2e955350cff03827fb15417aa4bad3edfb9d4bac3",
- "notes": "Erişilebilirlik servisi kaldırıldı; telefonda TV'ye özel parçalar kapalı; ana sayfa yenilemesi hafifletildi.",
+ "versionCode": 201,
+ "versionName": "00.10.115",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.115.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.115.apk.gz",
+ "size": 7066319,
+ "sha256": "30a362385c0ba97f6e4430ec8bc47068e4c90e0f856e18311c51e24da6170f2e",
+ "notes": "Google ile kodla giriş arka planda yarıda kalmaz; uygulamaya dönünce tamamlanır.",
  "patches": {
-  "196": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-196-200.bin",
-   "from": "2727ec610ddf24fb4eb43feffb501b4bb37ccad58e1239dff97d652410e39871",
-   "size": 701886
+  "200": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-200-201.bin",
+   "from": "5af78f5238ce54a3d7b3b1b2e955350cff03827fb15417aa4bad3edfb9d4bac3",
+   "size": 509542
   }
  }
 }
