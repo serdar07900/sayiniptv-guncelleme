@@ -1,0 +1,16 @@
+{
+ "versionCode": 205,
+ "versionName": "00.10.116",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.116.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.116.apk.gz",
+ "size": 7069132,
+ "sha256": "82587302cd4855f76b66120a324eda735a3c77811b23cb045495c6e5e7bfb00e",
+ "notes": "IPTV donması düzeltildi: izlerken arkada ikinci yayın bağlantısı açılmaz, yayın koparsa kendiliğinden yeniden bağlanır. Ayarlar baştan düzenlendi. Televizyona özel bölümler telefondan tamamen çıkarıldı.",
+ "patches": {
+  "202": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-205.bin",
+   "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
+   "size": 669593
+  }
+ }
+}

@@ -1,16 +1,16 @@
 {
- "versionCode": 201,
- "versionName": "00.10.115",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.115.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.115.apk.gz",
- "size": 7066319,
- "sha256": "30a362385c0ba97f6e4430ec8bc47068e4c90e0f856e18311c51e24da6170f2e",
- "notes": "Google ile kodla giriş arka planda yarıda kalmaz; uygulamaya dönünce tamamlanır.",
+ "versionCode": 202,
+ "versionName": "00.10.116",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.116.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/SAYINIPTV-00.10.116.apk.gz",
+ "size": 7064564,
+ "sha256": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
+ "notes": "IPTV donması düzeltildi: izlerken arkada ikinci yayın bağlantısı açılmaz, yayın koparsa kendiliğinden yeniden bağlanır. Ayarlar baştan düzenlendi. Televizyona özel bölümler telefondan tamamen çıkarıldı.",
  "patches": {
-  "200": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-200-201.bin",
-   "from": "5af78f5238ce54a3d7b3b1b2e955350cff03827fb15417aa4bad3edfb9d4bac3",
-   "size": 509542
+  "201": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/fark-201-202.bin",
+   "from": "30a362385c0ba97f6e4430ec8bc47068e4c90e0f856e18311c51e24da6170f2e",
+   "size": 649388
   }
  }
 }
