@@ -1,21 +1,21 @@
 {
- "versionCode": 219,
- "versionName": "00.10.123",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.123.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.123.apk.gz",
- "size": 7032463,
- "sha256": "77fb9d3e3ac2904979b63508ce022ef590d4b940ad63db83f3a07384b9b5ffba",
- "notes": "Arabellek ayarındaki yazı düzeltildi: Donmasın seçeneği kısa kesintiler içindir, yayın biraz geriden gelir.",
+ "versionCode": 221,
+ "versionName": "00.10.124",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.124.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.124.apk.gz",
+ "size": 7033612,
+ "sha256": "b093dadcc2c74249d8a45dad0db72bfdeec7254ea7c4156a83f253be771e15cf",
+ "notes": "ÖNEMLİ: Yayın kesilince kanal değiştirmeye gerek kalmadan asıl kanala döner ve daha sık yeniden bağlanır. Kurmanız önerilir.",
  "patches": {
-  "217": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-217-219.bin",
-   "from": "f03d61d5d28d9809f66b5d83d51fcd339e79d868bcc122cdd741709ead67acc5",
-   "size": 268107
+  "219": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-219-221.bin",
+   "from": "77fb9d3e3ac2904979b63508ce022ef590d4b940ad63db83f3a07384b9b5ffba",
+   "size": 378962
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-219.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-221.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 885322
+   "size": 890134
   }
  }
 }
