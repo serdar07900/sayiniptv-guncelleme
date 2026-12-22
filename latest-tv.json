@@ -1,21 +1,21 @@
 {
- "versionCode": 207,
- "versionName": "00.10.117",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.117.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.117.apk.gz",
- "size": 7067275,
- "sha256": "1f9c4642a29cfdcfa5ea79de9eb60c3d6cf7e385bbd6f36fc0888e77c3de30db",
- "notes": "Ayarlar'ın görünüşü yenilendi: simgesiz, sade ve kısa satırlar. Soldaki bölüm adları artık kesilmez.",
+ "versionCode": 209,
+ "versionName": "00.10.118",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.118.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.118.apk.gz",
+ "size": 7067473,
+ "sha256": "d2c9379889991b2520e201e44f927db6931c53d959ea87191a309cfcaa125620",
+ "notes": "Telefonda güncelleme yine uygulamanın içinden iner ve kurulur, tarayıcı açılmaz.",
  "patches": {
-  "205": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-205-207.bin",
-   "from": "82587302cd4855f76b66120a324eda735a3c77811b23cb045495c6e5e7bfb00e",
-   "size": 416943
+  "207": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-207-209.bin",
+   "from": "1f9c4642a29cfdcfa5ea79de9eb60c3d6cf7e385bbd6f36fc0888e77c3de30db",
+   "size": 280330
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-207.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-209.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 740338
+   "size": 740491
   }
  }
 }
