@@ -1,21 +1,21 @@
 {
- "versionCode": 210,
- "versionName": "00.10.119",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.119.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.119.apk.gz",
- "size": 7020902,
- "sha256": "7ee0d8170bc44adc8f1daa1c83287243c23bdc1196a1a13ea6eb56786b9eb9d8",
- "notes": "Kullanılmayan özellikler kaldırıldı, menüler sadeleşti. Yeni: Anlatımı değiştir (sesi radyodan ya da başka kanaldan alma).",
+ "versionCode": 212,
+ "versionName": "00.10.120",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.120.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.120.apk.gz",
+ "size": 7022233,
+ "sha256": "3596b93ba40abbe3bc9f97caada4d87dd4281c4a43ad5f9888b9aa1308ee69d3",
+ "notes": "Güvenli Klasör'de uygulamanın kaybolup yalnız sesinin kalması önlendi. Güncelleme penceresi yayın izlerken açılmaz.",
  "patches": {
-  "208": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-208-210.bin",
-   "from": "f38d3ed22e2cd538223641b98aabf6c57aea63562c4cedf2803b1aec5de245f3",
-   "size": 700440
+  "210": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-210-212.bin",
+   "from": "7ee0d8170bc44adc8f1daa1c83287243c23bdc1196a1a13ea6eb56786b9eb9d8",
+   "size": 395479
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-210.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-212.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 859616
+   "size": 866850
   }
  }
 }
