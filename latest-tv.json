@@ -1,21 +1,21 @@
 {
- "versionCode": 249,
- "versionName": "00.10.138",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.138.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.138.apk.gz",
- "size": 7123067,
- "sha256": "7663494218c4c67997afbd592e8bbd80122dad18f05021b711504a1f4ce48707",
- "notes": "Çocuk bölümü: sağlayıcının çocuk kategorisine karıştırdığı yetişkin film ve diziler gizlenir.",
+ "versionCode": 251,
+ "versionName": "00.10.139",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.139.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.139.apk.gz",
+ "size": 7122679,
+ "sha256": "87e0b1e958492b5bec859b3a4f75aa62f20990324d8c92780869e37613c4756c",
+ "notes": "TV ana sayfası sadeleşti: ayarlara tek giriş var (Televizyon satırındaki TV ayarları); Sistem ayarları, Ekran ve Ses kutuları kalktı.",
  "patches": {
-  "247": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-247-249.bin",
-   "from": "c11a3c6b6657552516e97144e276d22a7d5b70013ad6d4f963315f308cd59ac9",
-   "size": 399424
+  "249": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-249-251.bin",
+   "from": "7663494218c4c67997afbd592e8bbd80122dad18f05021b711504a1f4ce48707",
+   "size": 350814
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-249.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-251.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1019478
+   "size": 1023209
   }
  },
  "minCode": 237

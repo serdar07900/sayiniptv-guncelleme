@@ -1,21 +1,21 @@
 {
- "versionCode": 248,
- "versionName": "00.10.138",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.138.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.138.apk.gz",
- "size": 7117198,
- "sha256": "95d7f021fd1995cde03fe9719baa2cde326a380da656f11e908013ab457d34ed",
- "notes": "Çocuk bölümü: sağlayıcının çocuk kategorisine karıştırdığı yetişkin film ve diziler gizlenir.",
+ "versionCode": 250,
+ "versionName": "00.10.139",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.139.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.139.apk.gz",
+ "size": 7116818,
+ "sha256": "9bb6a489a1711189596fbf5ef8d35f5826a9166d997f96411c1805684b1fb4c8",
+ "notes": "TV ana sayfası sadeleşti: ayarlara tek giriş var (Televizyon satırındaki TV ayarları); Sistem ayarları, Ekran ve Ses kutuları kalktı.",
  "patches": {
-  "246": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-246-248.bin",
-   "from": "6edfa5afd72dce3733053709459a8dab97d6cc5b6f8b6f4ecf7bf5e4c7784683",
-   "size": 386683
+  "248": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-248-250.bin",
+   "from": "95d7f021fd1995cde03fe9719baa2cde326a380da656f11e908013ab457d34ed",
+   "size": 346078
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-248.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-250.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1024290
+   "size": 1028747
   }
  },
  "minCode": 224
