@@ -1,21 +1,21 @@
 {
- "versionCode": 250,
- "versionName": "00.10.139",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.139.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.139.apk.gz",
- "size": 7116818,
- "sha256": "9bb6a489a1711189596fbf5ef8d35f5826a9166d997f96411c1805684b1fb4c8",
- "notes": "TV ana sayfası sadeleşti: ayarlara tek giriş var (Televizyon satırındaki TV ayarları); Sistem ayarları, Ekran ve Ses kutuları kalktı.",
+ "versionCode": 252,
+ "versionName": "00.10.140",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.140.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.140.apk.gz",
+ "size": 7117249,
+ "sha256": "609df778e79baee05869d5330039fb4d2460532724248c3eaf6646865fd854e1",
+ "notes": "Canlı TV'de NOW TV, Teve 2, 360 ve Flash TV artık TKGS sırasındaki yerinde; ad farkı yüzünden kategorinin sonuna düşüyorlardı.",
  "patches": {
-  "248": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-248-250.bin",
-   "from": "95d7f021fd1995cde03fe9719baa2cde326a380da656f11e908013ab457d34ed",
-   "size": 346078
+  "250": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-250-252.bin",
+   "from": "9bb6a489a1711189596fbf5ef8d35f5826a9166d997f96411c1805684b1fb4c8",
+   "size": 347917
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-250.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-252.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1028747
+   "size": 1030393
   }
  },
  "minCode": 224
