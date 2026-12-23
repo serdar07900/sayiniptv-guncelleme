@@ -1,21 +1,21 @@
 {
- "versionCode": 237,
- "versionName": "00.10.132",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.132.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.132.apk.gz",
- "size": 7081393,
- "sha256": "951997315bd3a5ea2c38b5c5e905fc68a5b433931b44579cafe02725b873f9dc",
- "notes": "Cam görünümde pencerelerin arkasındaki yazılar artık görünmez, yayın karnesinin yazıları netleşti.",
+ "versionCode": 239,
+ "versionName": "00.10.133",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.133.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.133.apk.gz",
+ "size": 7104524,
+ "sha256": "7eda20ba1f630bd8f077758bd5583d90625420fd07fb7258f9d2396a0d4a350f",
+ "notes": "Programı baştan izle: süren programa geç kaldıysanız menüden başından açılır (sağlayıcı o kanal için arşiv tutuyorsa). Oyuncular: film sayfasında oyuncuların fotoğrafları görünür, birine basınca arşivinizdeki yapımları listelenir. Film serileri: serinin filmleri çıkış sırasıyla tek satırda.",
  "patches": {
-  "235": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-235-237.bin",
-   "from": "27ca786082c0ddb5e8046d77e0d012dd8cbc98234a563f05ea710884e9f43914",
-   "size": 485748
+  "237": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-237-239.bin",
+   "from": "951997315bd3a5ea2c38b5c5e905fc68a5b433931b44579cafe02725b873f9dc",
+   "size": 698527
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-237.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-239.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 966799
+   "size": 992304
   }
  },
  "minCode": 237

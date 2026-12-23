@@ -1,21 +1,21 @@
 {
- "versionCode": 236,
- "versionName": "00.10.132",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.132.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.132.apk.gz",
- "size": 7075410,
- "sha256": "22cab19174b9311dc29bb62d14424be9db7cb825d86dc240fbee0a2e93b05de8",
- "notes": "Cam görünümde pencerelerin arkasındaki yazılar artık görünmez, yayın karnesinin yazıları netleşti.",
+ "versionCode": 238,
+ "versionName": "00.10.133",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.133.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.133.apk.gz",
+ "size": 7098306,
+ "sha256": "1ca762dbbbab0e207a9e313c82af2be18f86bca65cd6ade515fc5df89c49a056",
+ "notes": "Programı baştan izle: süren programa geç kaldıysanız menüden başından açılır (sağlayıcı o kanal için arşiv tutuyorsa). Oyuncular: film sayfasında oyuncuların fotoğrafları görünür, birine basınca arşivinizdeki yapımları listelenir. Film serileri: serinin filmleri çıkış sırasıyla tek satırda.",
  "patches": {
-  "234": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-234-236.bin",
-   "from": "f532f38203c94a2b5461d2c11208e1c3799752dc5cabc246bf3dc732ae9647ce",
-   "size": 488625
+  "236": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-236-238.bin",
+   "from": "22cab19174b9311dc29bb62d14424be9db7cb825d86dc240fbee0a2e93b05de8",
+   "size": 663261
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-236.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-238.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 953279
+   "size": 988209
   }
  },
  "minCode": 224
