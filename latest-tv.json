@@ -1,21 +1,21 @@
 {
- "versionCode": 259,
- "versionName": "00.10.143",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.143.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.143.apk.gz",
- "size": 7133639,
- "sha256": "8f5f581fc85f138e51b9ab0dec43f2a2516ffae7402e21f57cec50aa1eaadc8c",
- "notes": "Telefon ya da TV kanal ve film resmi alırken evdeki öteki cihazda izlenen yayını kesmesin; ana sayfada seçili ilk uygulama kutusunun kesik sol kenarı düzeltildi.",
+ "versionCode": 261,
+ "versionName": "00.10.144",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.144.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.144.apk.gz",
+ "size": 7134402,
+ "sha256": "b8df769270068d63983db67495147453d7a7bc6f960568ec3bdbfcb66fdd4521",
+ "notes": "TV uykudan uyanınca Kumsal TV açılış animasyonuyla geliyor (Ayarlar'dan kapatılabilir).",
  "patches": {
-  "257": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-257-259.bin",
-   "from": "82c893d477c12807827fd88b40d69e7a762b03284eb3d81c2889cb1ea2ba10c0",
-   "size": 465971
+  "259": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-259-261.bin",
+   "from": "8f5f581fc85f138e51b9ab0dec43f2a2516ffae7402e21f57cec50aa1eaadc8c",
+   "size": 463283
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-259.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-261.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1060089
+   "size": 1057905
   }
  },
  "minCode": 237
