@@ -1,21 +1,21 @@
 {
- "versionCode": 247,
- "versionName": "00.10.137",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.137.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.137.apk.gz",
- "size": 7121471,
- "sha256": "c11a3c6b6657552516e97144e276d22a7d5b70013ad6d4f963315f308cd59ac9",
- "notes": "Film ve dizi kategori başlığı kumandayla seçilince okunuyor.",
+ "versionCode": 249,
+ "versionName": "00.10.138",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.138.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.138.apk.gz",
+ "size": 7123067,
+ "sha256": "7663494218c4c67997afbd592e8bbd80122dad18f05021b711504a1f4ce48707",
+ "notes": "Çocuk bölümü: sağlayıcının çocuk kategorisine karıştırdığı yetişkin film ve diziler gizlenir.",
  "patches": {
-  "243": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-243-247.bin",
-   "from": "c64039f05df2e2442eb7a8d8569b79565e562613995bfc708b166a6a7fdb9175",
-   "size": 626563
+  "247": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-247-249.bin",
+   "from": "c11a3c6b6657552516e97144e276d22a7d5b70013ad6d4f963315f308cd59ac9",
+   "size": 399424
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-247.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-249.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1015154
+   "size": 1019478
   }
  },
  "minCode": 237
