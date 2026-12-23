@@ -1,21 +1,21 @@
 {
- "versionCode": 232,
- "versionName": "00.10.130",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.130.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.130.apk.gz",
- "size": 7048953,
- "sha256": "af5c5e3193a3c0f614e9460b59e3b763db676bc6c0c3882fb86c4570c9f2095b",
- "notes": "Telefon: Güvenli Klasör'de uygulama içinden güncelleme düzeltildi. Kurulum yarıda kalırsa uyarı görünür.",
+ "versionCode": 234,
+ "versionName": "00.10.131",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.131.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.131.apk.gz",
+ "size": 7074225,
+ "sha256": "f532f38203c94a2b5461d2c11208e1c3799752dc5cabc246bf3dc732ae9647ce",
+ "notes": "Yayın karnesi eklendi (Ayarlar > Oynatma): yayın kaçta koptu, kaç saniye dondu. Donmasın ayarı kanala dönünce hemen geçerli olur.",
  "patches": {
-  "230": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-230-232.bin",
-   "from": "90b6e19beb111efbc853e57f07257432560b6830a73c85f7728603ca4b19a5c3",
-   "size": 577506
+  "232": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-232-234.bin",
+   "from": "af5c5e3193a3c0f614e9460b59e3b763db676bc6c0c3882fb86c4570c9f2095b",
+   "size": 671611
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-232.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-234.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 913547
+   "size": 941873
   }
  },
  "minCode": 224
