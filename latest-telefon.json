@@ -1,21 +1,21 @@
 {
- "versionCode": 254,
- "versionName": "00.10.141",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.141.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.141.apk.gz",
- "size": 7123700,
- "sha256": "fdfddc56d1c2175d1cefcc15c30cbe4952a222e9533335e7e8f38af960a23378",
- "notes": "TV'de Filmler, Diziler, Canlı TV ve Uydu listeleri daha akıcı: kutular sırayla kuruluyor ve yeniden kullanılıyor.",
+ "versionCode": 256,
+ "versionName": "00.10.142",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.142.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.142.apk.gz",
+ "size": 7125904,
+ "sha256": "2817bf5bc252fb7e367760b05ced505e741f685351a00d72390862dc08c25c2c",
+ "notes": "TV'de kanal açılırken ve Uydu'ya geçerken ekran daha az yoruluyor; Filmler'de seçili kategori başlığının kesik sol kenarı düzeltildi.",
  "patches": {
-  "252": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-252-254.bin",
-   "from": "609df778e79baee05869d5330039fb4d2460532724248c3eaf6646865fd854e1",
-   "size": 649776
+  "254": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-254-256.bin",
+   "from": "fdfddc56d1c2175d1cefcc15c30cbe4952a222e9533335e7e8f38af960a23378",
+   "size": 483535
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-254.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-256.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1035932
+   "size": 1046979
   }
  },
  "minCode": 224
