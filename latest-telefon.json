@@ -1,21 +1,21 @@
 {
- "versionCode": 244,
- "versionName": "00.10.136",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.136.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.136.apk.gz",
- "size": 7110393,
- "sha256": "6dd0ce11ddb13be38b61a50089a4ce37c48b58f113b40c694d81077e1dbdd667",
- "notes": "Telefon: güncelleme penceresi denemesi. Başka değişiklik yok.",
+ "versionCode": 246,
+ "versionName": "00.10.137",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.137.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.137.apk.gz",
+ "size": 7115606,
+ "sha256": "6edfa5afd72dce3733053709459a8dab97d6cc5b6f8b6f4ecf7bf5e4c7784683",
+ "notes": "Film ve dizi kategori başlığı kumandayla seçilince okunuyor.",
  "patches": {
-  "242": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-242-244.bin",
-   "from": "29f29131b3cb34cffd5f541799e61fed3767d9e1eeb4a16ecf260c15b2cc9953",
-   "size": 291496
+  "244": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-244-246.bin",
+   "from": "6dd0ce11ddb13be38b61a50089a4ce37c48b58f113b40c694d81077e1dbdd667",
+   "size": 619231
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-244.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-246.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1013895
+   "size": 1024226
   }
  },
  "minCode": 224

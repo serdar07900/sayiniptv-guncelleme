@@ -1,21 +1,21 @@
 {
- "versionCode": 243,
- "versionName": "00.10.135",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.135.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.135.apk.gz",
- "size": 7116134,
- "sha256": "c64039f05df2e2442eb7a8d8569b79565e562613995bfc708b166a6a7fdb9175",
- "notes": "Film ve dizi kategorileri düzenlendi: adlar okunur, sıra anlamlı; \"son bölüm\" kategorileri artık Filmler yerine Diziler'de. IPTV kanalları kendi kategorisi içinde uydudaki (TKGS) sıraya girer. İkisi de Ayarlar > Kanallar'dan kapatılabilir.",
+ "versionCode": 247,
+ "versionName": "00.10.137",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.137.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.137.apk.gz",
+ "size": 7121471,
+ "sha256": "c11a3c6b6657552516e97144e276d22a7d5b70013ad6d4f963315f308cd59ac9",
+ "notes": "Film ve dizi kategori başlığı kumandayla seçilince okunuyor.",
  "patches": {
-  "241": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-241-243.bin",
-   "from": "97566d0314ec7d7c2573981089c22acae88adf740fa962a4b7793b0d8cfeba05",
-   "size": 585776
+  "243": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-243-247.bin",
+   "from": "c64039f05df2e2442eb7a8d8569b79565e562613995bfc708b166a6a7fdb9175",
+   "size": 626563
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-243.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-247.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 995108
+   "size": 1015154
   }
  },
  "minCode": 237
