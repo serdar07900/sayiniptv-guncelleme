@@ -1,21 +1,21 @@
 {
- "versionCode": 253,
- "versionName": "00.10.140",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.140.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.140.apk.gz",
- "size": 7123121,
- "sha256": "112d1a296fe684698c54ce85446a3973d2bba51039c016efaeb8e0cce0623633",
- "notes": "Canlı TV'de NOW TV, Teve 2, 360 ve Flash TV artık TKGS sırasındaki yerinde; ad farkı yüzünden kategorinin sonuna düşüyorlardı.",
+ "versionCode": 255,
+ "versionName": "00.10.141",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.141.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.141.apk.gz",
+ "size": 7129581,
+ "sha256": "a84d80edf551d04e8da39384e1307532771fcb1ed1755b120238fa705d50df8c",
+ "notes": "TV'de Filmler, Diziler, Canlı TV ve Uydu listeleri daha akıcı: kutular sırayla kuruluyor ve yeniden kullanılıyor.",
  "patches": {
-  "251": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-251-253.bin",
-   "from": "87e0b1e958492b5bec859b3a4f75aa62f20990324d8c92780869e37613c4756c",
-   "size": 345556
+  "253": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-253-255.bin",
+   "from": "112d1a296fe684698c54ce85446a3973d2bba51039c016efaeb8e0cce0623633",
+   "size": 633730
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-253.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-255.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1021718
+   "size": 1049434
   }
  },
  "minCode": 237
