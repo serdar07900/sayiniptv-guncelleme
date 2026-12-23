@@ -1,21 +1,21 @@
 {
- "versionCode": 235,
- "versionName": "00.10.131",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.131.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.131.apk.gz",
- "size": 7080511,
- "sha256": "27ca786082c0ddb5e8046d77e0d012dd8cbc98234a563f05ea710884e9f43914",
- "notes": "Yayın karnesi eklendi (Ayarlar > Oynatma): yayın kaçta koptu, kaç saniye dondu. Donmasın ayarı kanala dönünce hemen geçerli olur.",
+ "versionCode": 237,
+ "versionName": "00.10.132",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.132.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.132.apk.gz",
+ "size": 7081393,
+ "sha256": "951997315bd3a5ea2c38b5c5e905fc68a5b433931b44579cafe02725b873f9dc",
+ "notes": "Cam görünümde pencerelerin arkasındaki yazılar artık görünmez, yayın karnesinin yazıları netleşti.",
  "patches": {
-  "233": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-233-235.bin",
-   "from": "71d2d5637db74d48ff6e393a5e508da6f67b2e2ccef4145ff617bdd17c715232",
-   "size": 732340
+  "235": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-235-237.bin",
+   "from": "27ca786082c0ddb5e8046d77e0d012dd8cbc98234a563f05ea710884e9f43914",
+   "size": 485748
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-235.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-237.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 948340
+   "size": 966799
   }
  },
  "minCode": 225

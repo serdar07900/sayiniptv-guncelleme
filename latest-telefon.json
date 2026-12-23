@@ -1,21 +1,21 @@
 {
- "versionCode": 234,
- "versionName": "00.10.131",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.131.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.131.apk.gz",
- "size": 7074225,
- "sha256": "f532f38203c94a2b5461d2c11208e1c3799752dc5cabc246bf3dc732ae9647ce",
- "notes": "Yayın karnesi eklendi (Ayarlar > Oynatma): yayın kaçta koptu, kaç saniye dondu. Donmasın ayarı kanala dönünce hemen geçerli olur.",
+ "versionCode": 236,
+ "versionName": "00.10.132",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.132.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.132.apk.gz",
+ "size": 7075410,
+ "sha256": "22cab19174b9311dc29bb62d14424be9db7cb825d86dc240fbee0a2e93b05de8",
+ "notes": "Cam görünümde pencerelerin arkasındaki yazılar artık görünmez, yayın karnesinin yazıları netleşti.",
  "patches": {
-  "232": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-232-234.bin",
-   "from": "af5c5e3193a3c0f614e9460b59e3b763db676bc6c0c3882fb86c4570c9f2095b",
-   "size": 671611
+  "234": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-234-236.bin",
+   "from": "f532f38203c94a2b5461d2c11208e1c3799752dc5cabc246bf3dc732ae9647ce",
+   "size": 488625
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-234.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-236.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 941873
+   "size": 953279
   }
  },
  "minCode": 224
