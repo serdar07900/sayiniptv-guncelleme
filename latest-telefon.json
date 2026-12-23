@@ -1,21 +1,21 @@
 {
- "versionCode": 260,
- "versionName": "00.10.144",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.144.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.144.apk.gz",
- "size": 7128528,
- "sha256": "51a46ac809fe2969ba20197c9c7f31ad0cee5836e3eed6cd1c1d9d2216095145",
- "notes": "TV uykudan uyanınca Kumsal TV açılış animasyonuyla geliyor (Ayarlar'dan kapatılabilir).",
+ "versionCode": 262,
+ "versionName": "00.10.145",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.145.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.145.apk.gz",
+ "size": 7129565,
+ "sha256": "97f1323375a838a17dc5dc9dec9f56145183e498180526c79a90070a1c4c2c58",
+ "notes": "TV uykudan uyanınca açılış animasyonunun gelmemesi düzeltildi.",
  "patches": {
-  "258": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-258-260.bin",
-   "from": "6f460c40200a8348af19ff8448ac11f4abe88ee2abce73b5b689906344814421",
-   "size": 439736
+  "260": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-260-262.bin",
+   "from": "51a46ac809fe2969ba20197c9c7f31ad0cee5836e3eed6cd1c1d9d2216095145",
+   "size": 382839
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-260.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-262.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1049224
+   "size": 1054215
   }
  },
  "minCode": 224
