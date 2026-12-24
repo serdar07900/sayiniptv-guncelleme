@@ -1,21 +1,21 @@
 {
- "versionCode": 262,
- "versionName": "00.10.145",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.145.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.145.apk.gz",
- "size": 7129565,
- "sha256": "97f1323375a838a17dc5dc9dec9f56145183e498180526c79a90070a1c4c2c58",
- "notes": "TV uykudan uyanınca açılış animasyonunun gelmemesi düzeltildi.",
+ "versionCode": 264,
+ "versionName": "00.10.146",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.146.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.146.apk.gz",
+ "size": 7136543,
+ "sha256": "83a33870b7dae424eb6392f65252effee0dd5210d2837387ea90018f1eb9e3de",
+ "notes": "Yayın karnesi kopmanın kaynağını da yazıyor: Wi-Fi, internet ya da sağlayıcı (tahmin). Ayarlar > Oynatma > Yayın karnesi",
  "patches": {
-  "260": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-260-262.bin",
-   "from": "51a46ac809fe2969ba20197c9c7f31ad0cee5836e3eed6cd1c1d9d2216095145",
-   "size": 382839
+  "262": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-262-264.bin",
+   "from": "97f1323375a838a17dc5dc9dec9f56145183e498180526c79a90070a1c4c2c58",
+   "size": 664323
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-262.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-264.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1054215
+   "size": 1051695
   }
  },
  "minCode": 224
