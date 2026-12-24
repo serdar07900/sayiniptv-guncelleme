@@ -1,21 +1,21 @@
 {
- "versionCode": 267,
- "versionName": "00.10.147",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.147.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.147.apk.gz",
- "size": 7144792,
- "sha256": "ae665156271a6d3c335f587cba8fe5bdd5ea7d61f40a34f1ae5a86b5fc4d3299",
- "notes": "Listede canlı önizleme kapalıyken yayın sağdaki küçük ekranda oynamaya devam ediyordu. Artık sağ panel tamamen gizleniyor, kanal listesi bütün ekranı kaplıyor, kanal yalnız tam ekranda oynuyor.",
+ "versionCode": 269,
+ "versionName": "00.10.148",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.148.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.148.apk.gz",
+ "size": 7154961,
+ "sha256": "10f1b1a03be62fa4ae9e568bbd2f6f57741a7abd49f658ea205041a1e850b380",
+ "notes": "Kanal açılırken görüntünün 1 saniye donmuş gibi durması giderildi: geçiş ekranı artık yayın gerçekten akınca kalkıyor.",
  "patches": {
-  "265": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-265-267.bin",
-   "from": "306b3d3a3864f7d11d653c769f5005528d2ec6f658c6fbf5b555d02cb452fece",
-   "size": 397164
+  "267": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-267-269.bin",
+   "from": "ae665156271a6d3c335f587cba8fe5bdd5ea7d61f40a34f1ae5a86b5fc4d3299",
+   "size": 742501
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-267.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-269.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1067155
+   "size": 1097377
   }
  },
  "minCode": 237
