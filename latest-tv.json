@@ -1,21 +1,21 @@
 {
- "versionCode": 271,
- "versionName": "00.10.149",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.149.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.149.apk.gz",
- "size": 7163239,
- "sha256": "5c7c983c1fe4777144fa6026aa6fb80682d52b08d45e673f3390cdd666ae4a03",
- "notes": "Kanal geçiş ekranında Türk kanallarının kutusuz, temiz logoları kullanılıyor.",
+ "versionCode": 273,
+ "versionName": "00.10.150",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.150.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.150.apk.gz",
+ "size": 7163439,
+ "sha256": "a163d45da8d426c5f7e8b83f2f5ef069e7388c604878b7df4c80f1b47e7fbb3e",
+ "notes": "Kanal geçiş ekranının zemini koyulaştı: uzun süre açık kalan kanalın ekranda bıraktığı silik iz daha az belli olur.",
  "patches": {
-  "269": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-269-271.bin",
-   "from": "10f1b1a03be62fa4ae9e568bbd2f6f57741a7abd49f658ea205041a1e850b380",
-   "size": 593778
+  "271": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-271-273.bin",
+   "from": "5c7c983c1fe4777144fa6026aa6fb80682d52b08d45e673f3390cdd666ae4a03",
+   "size": 308239
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-271.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-273.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1100640
+   "size": 1100801
   }
  },
  "minCode": 237
