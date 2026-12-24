@@ -1,21 +1,21 @@
 {
- "versionCode": 265,
- "versionName": "00.10.146",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.146.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.146.apk.gz",
- "size": 7142588,
- "sha256": "306b3d3a3864f7d11d653c769f5005528d2ec6f658c6fbf5b555d02cb452fece",
- "notes": "Yayın karnesi kopmanın kaynağını da yazıyor: Wi-Fi, internet ya da sağlayıcı (tahmin). Ayarlar > Oynatma > Yayın karnesi",
+ "versionCode": 267,
+ "versionName": "00.10.147",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.147.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.147.apk.gz",
+ "size": 7144792,
+ "sha256": "ae665156271a6d3c335f587cba8fe5bdd5ea7d61f40a34f1ae5a86b5fc4d3299",
+ "notes": "Listede canlı önizleme kapalıyken yayın sağdaki küçük ekranda oynamaya devam ediyordu. Artık sağ panel tamamen gizleniyor, kanal listesi bütün ekranı kaplıyor, kanal yalnız tam ekranda oynuyor.",
  "patches": {
-  "263": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-263-265.bin",
-   "from": "86dae4405fa1f6fcbfa2182c1d80cb98743e258111b2c7cee10187e786d0315a",
-   "size": 685469
+  "265": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-265-267.bin",
+   "from": "306b3d3a3864f7d11d653c769f5005528d2ec6f658c6fbf5b555d02cb452fece",
+   "size": 397164
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-265.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-267.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1067961
+   "size": 1067155
   }
  },
  "minCode": 237

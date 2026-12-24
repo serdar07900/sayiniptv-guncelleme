@@ -1,21 +1,21 @@
 {
- "versionCode": 264,
- "versionName": "00.10.146",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.146.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.146.apk.gz",
- "size": 7136543,
- "sha256": "83a33870b7dae424eb6392f65252effee0dd5210d2837387ea90018f1eb9e3de",
- "notes": "Yayın karnesi kopmanın kaynağını da yazıyor: Wi-Fi, internet ya da sağlayıcı (tahmin). Ayarlar > Oynatma > Yayın karnesi",
+ "versionCode": 266,
+ "versionName": "00.10.147",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.147.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.147.apk.gz",
+ "size": 7138746,
+ "sha256": "24172695c3942a4fc3e6ede60378387c2e72e60870f53cbaaa07dc929489adbc",
+ "notes": "Listede canlı önizleme kapalıyken yayın sağdaki küçük ekranda oynamaya devam ediyordu. Artık sağ panel tamamen gizleniyor, kanal listesi bütün ekranı kaplıyor, kanal yalnız tam ekranda oynuyor.",
  "patches": {
-  "262": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-262-264.bin",
-   "from": "97f1323375a838a17dc5dc9dec9f56145183e498180526c79a90070a1c4c2c58",
-   "size": 664323
+  "264": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-264-266.bin",
+   "from": "83a33870b7dae424eb6392f65252effee0dd5210d2837387ea90018f1eb9e3de",
+   "size": 380071
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-264.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-266.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1051695
+   "size": 1048340
   }
  },
  "minCode": 224
