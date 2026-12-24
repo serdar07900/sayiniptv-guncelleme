@@ -1,21 +1,21 @@
 {
- "versionCode": 276,
- "versionName": "00.10.152",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.152.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.152.apk.gz",
- "size": 7163350,
- "sha256": "78e4375543a255ae700e0964a25ec126567a9fd70b8df22074f2e6269c6584a3",
- "notes": "Kanal listesine girerken ve kaydırırken kalan kısa takılmalar azaltıldı: kartlar tek parça kayar, logolar sırayla gelir.",
+ "versionCode": 278,
+ "versionName": "00.10.153",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.153.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.153.apk.gz",
+ "size": 7164176,
+ "sha256": "cb07d1335f0789f13aa5370249ad37dc9fcf38e148514b8cdced687fa44e703a",
+ "notes": "Kanal listesinde OK tuşu artık her zaman kanalı açar: yayındaki program bitince \"geri izleme yok\" deyip açmıyordu.",
  "patches": {
-  "274": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-274-276.bin",
-   "from": "2532e08445392c5176d90be362d5ac22410e5143d4ccd30ca07537baea07983b",
-   "size": 576742
+  "276": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-276-278.bin",
+   "from": "78e4375543a255ae700e0964a25ec126567a9fd70b8df22074f2e6269c6584a3",
+   "size": 385304
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-276.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-278.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1106460
+   "size": 1103063
   }
  },
  "minCode": 224
