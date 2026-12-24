@@ -1,21 +1,21 @@
 {
- "versionCode": 268,
- "versionName": "00.10.148",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.148.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.148.apk.gz",
- "size": 7149190,
- "sha256": "0ae7650935e2e10b2d9286a5edf2ebc9f275e9157a70f921d197cc6cd0facb2f",
- "notes": "Kanal açılırken görüntünün 1 saniye donmuş gibi durması giderildi: geçiş ekranı artık yayın gerçekten akınca kalkıyor.",
+ "versionCode": 270,
+ "versionName": "00.10.149",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.149.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.149.apk.gz",
+ "size": 7157539,
+ "sha256": "456f143b25211d3dbf6ef00681b0b7aaafde5a09c715a21f0177d912d4b9e77c",
+ "notes": "Kanal geçiş ekranında Türk kanallarının kutusuz, temiz logoları kullanılıyor.",
  "patches": {
-  "266": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-266-268.bin",
-   "from": "24172695c3942a4fc3e6ede60378387c2e72e60870f53cbaaa07dc929489adbc",
-   "size": 743442
+  "268": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-268-270.bin",
+   "from": "0ae7650935e2e10b2d9286a5edf2ebc9f275e9157a70f921d197cc6cd0facb2f",
+   "size": 586279
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-268.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-270.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1087043
+   "size": 1095526
   }
  },
  "minCode": 224
