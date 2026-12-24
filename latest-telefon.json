@@ -1,21 +1,21 @@
 {
- "versionCode": 274,
- "versionName": "00.10.151",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.151.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.151.apk.gz",
- "size": 7159348,
- "sha256": "2532e08445392c5176d90be362d5ac22410e5143d4ccd30ca07537baea07983b",
- "notes": "Kanal listesinde ve afişlerde gezinmek hafifledi: her tuşta ve her logo gelişinde bütün liste baştan dizilmiyor.",
+ "versionCode": 276,
+ "versionName": "00.10.152",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.152.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.152.apk.gz",
+ "size": 7163350,
+ "sha256": "78e4375543a255ae700e0964a25ec126567a9fd70b8df22074f2e6269c6584a3",
+ "notes": "Kanal listesine girerken ve kaydırırken kalan kısa takılmalar azaltıldı: kartlar tek parça kayar, logolar sırayla gelir.",
  "patches": {
-  "272": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-272-274.bin",
-   "from": "78cfbe640a8368008d56b18565aef251872d35172b54495802131f96eefaf391",
-   "size": 488596
+  "274": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-274-276.bin",
+   "from": "2532e08445392c5176d90be362d5ac22410e5143d4ccd30ca07537baea07983b",
+   "size": 576742
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-274.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-276.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1098312
+   "size": 1106460
   }
  },
  "minCode": 224

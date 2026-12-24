@@ -1,21 +1,21 @@
 {
- "versionCode": 275,
- "versionName": "00.10.151",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.151.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.151.apk.gz",
- "size": 7165037,
- "sha256": "31bd4193386d991a83515e318167d3e17f39870cd12d104bb5a5a71014a11e2c",
- "notes": "Kanal listesinde ve afişlerde gezinmek hafifledi: her tuşta ve her logo gelişinde bütün liste baştan dizilmiyor.",
+ "versionCode": 277,
+ "versionName": "00.10.152",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.152.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.152.apk.gz",
+ "size": 7168700,
+ "sha256": "126f20cea22050a59f68baf009295f3460f40d29701e71498ce9f0f878a49e32",
+ "notes": "Kanal listesine girerken ve kaydırırken kalan kısa takılmalar azaltıldı: kartlar tek parça kayar, logolar sırayla gelir.",
  "patches": {
-  "273": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-273-275.bin",
-   "from": "a163d45da8d426c5f7e8b83f2f5ef069e7388c604878b7df4c80f1b47e7fbb3e",
-   "size": 509360
+  "275": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-275-277.bin",
+   "from": "31bd4193386d991a83515e318167d3e17f39870cd12d104bb5a5a71014a11e2c",
+   "size": 566302
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-275.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-277.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1107401
+   "size": 1103769
   }
  },
  "minCode": 237
