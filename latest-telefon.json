@@ -1,21 +1,21 @@
 {
- "versionCode": 278,
- "versionName": "00.10.153",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.153.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.153.apk.gz",
- "size": 7164176,
- "sha256": "cb07d1335f0789f13aa5370249ad37dc9fcf38e148514b8cdced687fa44e703a",
- "notes": "Kanal listesinde OK tuşu artık her zaman kanalı açar: yayındaki program bitince \"geri izleme yok\" deyip açmıyordu.",
+ "versionCode": 280,
+ "versionName": "00.10.154",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.154.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-SAYINIPTV-00.10.154.apk.gz",
+ "size": 7177558,
+ "sha256": "605162a0926d0af82c25f0e38936073422f288170e52dd826b7344c638064754",
+ "notes": "IPTV kanalı takılıyorsa kendiliğinden bir alt kaliteye geçer, bağlantı düzelince yine Full HD'ye döner (Ayarlar > Oynatma).",
  "patches": {
-  "276": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-276-278.bin",
-   "from": "78e4375543a255ae700e0964a25ec126567a9fd70b8df22074f2e6269c6584a3",
-   "size": 385304
+  "278": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-278-280.bin",
+   "from": "cb07d1335f0789f13aa5370249ad37dc9fcf38e148514b8cdced687fa44e703a",
+   "size": 701759
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-278.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/Telefon-fark-202-280.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1103063
+   "size": 1121810
   }
  },
  "minCode": 224
