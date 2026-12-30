@@ -1,21 +1,21 @@
 {
- "versionCode": 283,
- "versionName": "00.10.155",
- "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.155.apk",
- "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.155.apk.gz",
- "size": 7184303,
- "sha256": "f23ca6aa98d1b31b7bc130656a9f21dec816ebb0b55a817bd156f0e5391520e8",
- "notes": "Kumandada numara yazınca büyük rakam yerine küçük bir kart çıkar: kanalın logosu, numarası ve adı.",
+ "versionCode": 285,
+ "versionName": "00.10.156",
+ "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.156.apk",
+ "gz": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-SAYINIPTV-00.10.156.apk.gz",
+ "size": 7185073,
+ "sha256": "4c775c78e1dec034736ec69c1454affc64bf1deb912789aa71640476ebeb83fc",
+ "notes": "Otomatik kalite: geçilen kalite tamamen kesilirse ya da Full HD'ye dönüş açılmazsa yayın artık donuk kalmaz, çalışan kaliteye geçer.",
  "patches": {
-  "281": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-281-283.bin",
-   "from": "0120b526fe922558b9648ad6b072c0f191b3e412ab88a9459d8a2fd424e8c455",
-   "size": 473425
+  "283": {
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-283-285.bin",
+   "from": "f23ca6aa98d1b31b7bc130656a9f21dec816ebb0b55a817bd156f0e5391520e8",
+   "size": 484404
   },
   "202": {
-   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-283.bin",
+   "url": "https://raw.githubusercontent.com/serdar07900/sayiniptv-guncelleme/main/TV-fark-202-285.bin",
    "from": "5d548b25dbcf2f5a37cc8ea8ff8527f1dfee13468fcb175b3b28dce96f67ae0a",
-   "size": 1127728
+   "size": 1124664
   }
  },
  "minCode": 237
